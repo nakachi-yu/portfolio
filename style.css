@@ -11,41 +11,162 @@
     box-sizing: border-box;
 }
 
+img {
+    width: 100%;
+}
+
+.lexend {
+    font-family: "Lexend", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+header a {
+    font-family: "Lexend", sans-serif;
+    font-size: 24px;
+    /* 必要に応じてサイズを調整 */
+}
+
+
+
+
+
+h1 {
+    font-size: clamp(24px, 2vw, 40px);
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: clamp(20px, 2vw, 28px);
+    margin-bottom: 10px;
+}
+
+p,
+ul {
+    font-size: clamp(16px, 2vw, 24px);
+}
+
+main {
+    margin-left: 20%;
+    width: 80%;
+
+    padding: 56px;
+}
+
+section {
+    height: 100vh;
+    width: 100%;
+    margin-block: 56px;
+}
+
 /* ------------------------------------------------------------------------ */
 /* ----top---- */
 /* ------------------------------------------------------------------------ */
 
-span{
-    font-size: 64px;
+.title {
+    font-size: clamp(24px, 5vw, 64px);
     margin-bottom: 20px;
+
+    display: none;
 }
 
 /* ------------------------------------------------------------------------ */
 /* ----profile---- */
 /* ------------------------------------------------------------------------ */
 
-header{
+/* ----header---- */
+
+header {
     background-color: rgb(59, 59, 59);
 
-    width: 30%;
+    padding: clamp(10px, 2vw, 50px);
+
+    height: 100vh;
+    width: 20%;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
 }
 
-ul{
+header ul {
     list-style-type: none;
 
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
-    align-items: center;
-    gap: 20px;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 220px;
 
 }
 
-header a{
+header a {
     color: #fff;
-    font-size: 64px;
+    font-size: clamp(16px, 4vw, 64px);
+
+    text-decoration: none;
 }
 
+.header-anime {
+    overflow: hidden;
+}
+
+.header-anime.show {
+    display: flex;
+}
+
+
+/* ----scroll---- */
+
+
+
+/* ----profile---- */
+
+写真と .profile-main {}
+
+
+.profile-img {
+    border-radius:
+        62% 38% 49% 51% / 54% 35% 65% 46%;
+    /* background: url(img/IMG_20230704_191521.jpg) no-repeat center/contain; */
+    background-color: aquamarine;
+    overflow: hidden;
+
+    margin-right: 32px;
+
+    width: 300px;
+    height: 300px;
+}
+
+.profile-sb {
+    width: 70%;
+}
+
+.profile-img img {
+    width: 100%;
+}
+
+.profile-main {
+
+    display: flex;
+    justify-content: flex-start;
+
+    width: 100%;
+}
+
+
+.profile-pr {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
 
 
@@ -63,15 +184,92 @@ header a{
 /* ------------------------------------------------------------------------ */
 /* ----work---- */
 /* ------------------------------------------------------------------------ */
+#work {
+    padding: 56px;
+    margin: 0;
+
+    
+}
+
+
+#work h1{
+    height: 5%;
+}
+
+.work-consept {
+    width: 100%;
+    height: 25%;
+}
+
+/* 写真と環境や工夫 */
+.work-main {
+    display: flex;
+    height: 60%;
+    width: 100%;
+
+}
+
+/* 写真二つ */
+.work-pkcuer{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 0;
+    height: 100%;
+    width: 60%;
+
+    margin-right: 56px
+}
+
+/* 写真 外側*/
+.work-img{
+
+    height: 100%;
+    overflow: hidden;
+
+    overflow-y: auto;
+}
+
+.work-img:first-child{
+    margin-right: 56px
+}
+
+.work-img img{
+    /* Flex/Grid */
+    display: flex;
+
+    overflow-x: auto;
+    /* (横スクロール表示) */
+    overflow-y: hidden;
+    padding: 0;
+}
+
+.work-img:first-child  img{
+
+    padding: 0;
+}
+
+.work-img:last-child img {
+    padding: 0;
+    margin: 0;
+}
 
 
 
+/* 環境や工夫 */
+.work-explanation {
+    width: 40%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    align-items: flex-start;
+
+    gap: 80px;
+}
 
 
-
-
-
-
-
-
-
+#work li {
+    margin-left: 30px;
+}
