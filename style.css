@@ -345,12 +345,6 @@ small{
     margin-bottom:40px;
 }
 
-.title-line{
-    width:60px;
-    height:2px;
-    background:#9d9d7a;
-    margin-bottom:40px;
-}
 
 .work-text h2{
     font-size:18px;
@@ -416,14 +410,14 @@ small{
 }
 
 .card li{
-    margin-bottom:25px;
+    margin-bottom:15px;
 }
 
 .card span{
     display:block;
     font-size:14px;
     color:#777;
-    margin-bottom:8px;
+    margin-bottom:5px;
 }
 
 .check-list li{
