@@ -33,8 +33,8 @@ $(document).ready(function () {
     $('.about').on('click', function () {
 
         // Workを逆再生
-    $('#work-concept,#work-project,#work-ingenuity,#work-technology')
-                .removeClass('show');
+        $('#work-concept,#work-project,#work-ingenuity,#work-technology')
+            .removeClass('show');
 
         // アニメーション完了後に切替
         setTimeout(function () {
@@ -60,17 +60,40 @@ $(document).ready(function () {
 
         }, 200);
 
+
+        $('.timeline').removeClass('active');
+        $('.timeline li').removeClass('show');
+
+        setTimeout(function () {
+
+            $('.timeline').addClass('active');
+
+            $('.timeline li').each(function (index) {
+
+                let item = $(this);
+
+                setTimeout(function () {
+
+                    item.addClass('show');
+
+                }, index * 400);
+
+            });
+
+        }, 700);
+
+
     });
 
     // =============================================================
     // ABUTクリック
     // =============================================================
-    
+
     $('.work').click(function () {
 
         // aboutを逆再生
-     $('#profile-my,#profile-career,#profile-skills')
-                .removeClass('show');
+        $('#profile-my,#profile-career,#profile-skills')
+            .removeClass('show');
 
         // アニメーション完了後に切替
         setTimeout(function () {
