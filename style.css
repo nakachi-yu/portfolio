@@ -503,9 +503,6 @@ header a {
     height: 60%;
 }
 
-.work-image{
-    margin-left: 60px;
-}
 
 .work-text h1{
     font-size:48px;
@@ -524,9 +521,7 @@ header a {
     margin-bottom:30px;
 }
 
-.work-image img{
-    width:100%;
-}
+
 
 /* ====================下部 */
 
@@ -605,6 +600,135 @@ header a {
     flex-direction:column;
     gap:20px;
 }
+
+
+
+
+
+
+
+
+.work-mockup{
+    display: flex;
+    align-items: center;
+}
+
+/* =========================
+PC
+========================= */
+
+.pc-mockup{
+    position: relative;
+    width: 80%;
+}
+
+.mockup-img{
+    width: 100%;
+    display: block;
+}
+
+.pc-screen{
+    position: absolute;
+
+    top: 3%;
+    left: 12%;
+
+    width: 79%;
+    height: 80%;
+
+    overflow: hidden;
+
+    z-index: -1;
+}
+
+/* =========================
+スマホ
+========================= */
+
+.sp-mockup{
+    position: relative;
+    width: 20%;
+}
+
+.sp-screen{
+    position: absolute;
+
+    top: 2%;
+    left: 6%;
+
+    width: 90%;
+    height: 96%;
+
+    overflow: hidden;
+
+    z-index: -1;
+}
+
+/* =========================
+スクリーン画像
+========================= */
+
+.scroll-img{
+    width: 100%;
+    display: block;
+
+    animation: scrollDemo 20s ease-in-out infinite;
+}
+
+
+@keyframes scrollDemo{
+
+    0%{
+        transform: translateY(0);
+    }
+
+    45%{
+        transform: translateY(calc(-100% + 350px));
+    }
+
+    55%{
+        transform: translateY(calc(-100% + 350px));
+    }
+
+    100%{
+        transform: translateY(0);
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* ==================== */
 /* スマホ */
