@@ -26,16 +26,23 @@ tabs.forEach(tab => {
 
 $(document).ready(function () {
 
+    // =============================================================
+    // ABUTクリック
+    // =============================================================
+
     $('.about').on('click', function () {
 
+        // Workを逆再生
     $('#work-concept,#work-project,#work-ingenuity,#work-technology')
                 .removeClass('show');
 
+        // アニメーション完了後に切替
         setTimeout(function () {
 
             $('#work').hide();
             $('#profile').show();
 
+            // aboutを順番に表示
             $('#profile-my,#profile-career,#profile-skills')
                 .removeClass('show');
 
@@ -55,16 +62,23 @@ $(document).ready(function () {
 
     });
 
+    // =============================================================
+    // ABUTクリック
+    // =============================================================
+    
     $('.work').click(function () {
 
+        // aboutを逆再生
      $('#profile-my,#profile-career,#profile-skills')
                 .removeClass('show');
 
+        // アニメーション完了後に切替
         setTimeout(function () {
 
             $('#profile').hide();
             $('#work').show();
 
+            // workを順番に表示
             $('#work-concept,#work-project,#work-ingenuity,#work-technology')
                 .removeClass('show');
 
@@ -88,22 +102,6 @@ $(document).ready(function () {
         }, 200);
 
     });
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
