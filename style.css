@@ -78,6 +78,9 @@ section{
 /* ----profile---- */
 /* ------------------------------------------------------------------------ */
 
+
+
+
 body{
     font-family:'Noto Sans JP',sans-serif;
     background:#f7f7f7;
@@ -173,6 +176,33 @@ main{
 
 /* profile */
 
+#profile{
+    overflow: hidden;
+}
+
+#profile-my,
+#profile-career,
+#profile-skills{
+    opacity: 1;
+    transition: all 2s cubic-bezier(.22,1,.36,1);
+}
+
+#profile-my{
+    transform: translateX(-1200px);
+}
+
+#profile-career{
+    transform: translateX(1200px);
+}
+
+#profile-skills{
+    transform: translateY(1200px);
+}
+
+.show{
+    transform: translate(0) !important;
+}
+
 .profile{
     display:flex;
     gap:40px;
@@ -225,9 +255,6 @@ main{
 
 /* skills */
 
-.skills{
-    margin-top:30px;
-}
 
 .section-title{
     display:flex;
@@ -254,6 +281,73 @@ main{
 
 
 
+.skills{
+    border:1px solid #e5e5e5;
+    border-radius:12px;
+    overflow:hidden;
+    
+    width: 100%;
+    height: fit-content;
+
+    margin-top:30px;
+}
+
+.skill-tabs{
+    display:flex;
+}
+
+.tab-btn{
+    flex:1;
+    padding:18px;
+    border:none;
+    background:#f7f7f7;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+.tab-btn.active{
+    background:#2f343d;
+    color:#fff;
+}
+
+.tab-content{
+    display:none;
+    padding:30px;
+}
+
+.tab-content.active{
+    display:block;
+}
+
+.skill-list{
+    display:grid;
+    grid-template-columns:200px 1fr;
+    color: #222;
+}
+
+.skill-list ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+    border-right:1px solid #e5e5e5;
+}
+
+.skill-list li{
+    margin-bottom:25px;
+    font-weight:600;
+}
+
+.skill-detail{
+    padding-left:30px;
+}
+
+.skill-detail p{
+    margin-bottom:25px;
+    line-height:1.8;
+}
+
+
 
 /* ----header---- */
 
@@ -272,6 +366,12 @@ header {
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+header span{
+    width: fit-content;
+    height: 5%;
+    background-color: #eee;
 }
 
 header nav{
@@ -307,10 +407,6 @@ header a {
 
 
 
-small{
-    align-self: flex-end;
-}
-
 /* ----scroll---- */
 
 
@@ -321,6 +417,11 @@ small{
 /* ------------------------------------------------------------------------ */
 /* ----work---- */
 /* ------------------------------------------------------------------------ */
+
+#work{
+    display: none;
+}
+
 .work-detail{
     max-width:1200px;
     margin:auto;
@@ -329,7 +430,6 @@ small{
 .work-hero{
     display:grid;
     grid-template-columns: 35% 65%;
-    gap:60px;
 
     padding:50px;
 
@@ -337,7 +437,11 @@ small{
     border:1px solid #ececec;
     border-radius:12px;
 
-    /* height: 60%; */
+    height: 60%;
+}
+
+.work-image{
+    margin-left: 60px;
 }
 
 .work-text h1{

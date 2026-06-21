@@ -22,3 +22,49 @@ tabs.forEach(tab => {
     });
 
 });
+
+
+$(document).ready(function () {
+
+    $('.about').on('click', function () {
+
+        $('#profile-my,#profile-career,#profile-skills')
+            .removeClass('show');
+
+        setTimeout(function () {
+            $('#profile-my').addClass('show');
+        }, 100);
+
+        setTimeout(function () {
+            $('#profile-career').addClass('show');
+        }, 300);
+
+        setTimeout(function () {
+            $('#profile-skills').addClass('show');
+        }, 500);
+
+    });
+
+    $('.work').click(function (e) {
+        e.preventDefault();
+
+        $('#profile-my,#profile-career,#profile-skills')
+            .removeClass('show');
+
+    });
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+});

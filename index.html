@@ -16,9 +16,9 @@
 
         <nav>
             <ul>
-                <li><a href="#">TOP</a></li>
-                <li class="active"><a href="#">ABOUT</a></li>
-                <li><a href="#">WORKS</a></li>
+                <li class="top"><a href="#">TOP</a><span></span></li>
+                <li class="about"><a href="#profile">ABOUT</a><span></span></li>
+                <li class="work"><a href="#work">WORKS</a><span></span></li>
             </ul>
         </nav>
 
@@ -31,7 +31,7 @@
         <section id="profile">
             <div class="about-grid">
 
-                <article class="card profile">
+                <article class="card profile" id="profile-my">
 
                     <div class="profile-img">
                         <img src="img/26137.jpg" alt="顔写真">
@@ -60,7 +60,7 @@
 
                 </article>
 
-                <article class="card timeline">
+                <article class="card timeline" id="profile-career">
 
                     <h3>経歴</h3>
 
@@ -96,51 +96,67 @@
             </div>
 
 
-            <div class="card skills">
+            <div class="card skills" id="profile-skills">
 
                 <div class="section-title">
                     <h2>スキル</h2>
                 </div>
 
-                <div class="skill-grid">
+                <section class="skills">
 
-                    <div class="skill-item">
-                        <h3>HTML</h3>
-                        <p>Semantic HTMLを理解</p>
+                    <div class="skill-tabs">
+                        <button class="tab-btn active" data-tab="language">言語</button>
+                        <button class="tab-btn" data-tab="design">デザイン</button>
+                        <button class="tab-btn" data-tab="tool">開発ツール</button>
                     </div>
 
-                    <div class="skill-item">
-                        <h3>CSS</h3>
-                        <p>Flexbox / Grid対応</p>
+                    <div class="tab-content active" id="language">
+                        <div class="skill-list">
+                            <ul>
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                            </ul>
+
+                            <div class="skill-detail">
+                                <p>✔ セマンティックHTML / フォーム作成 / SEO対策</p>
+                                <p>✔ Flexbox・Grid / レスポンシブ対応 / アニメーション</p>
+                                <p>✔ ハンバーガーメニュー / モーダル / スクロールアニメーション</p>
+                            </div>
+                        </div>
                     </div>
 
-                    <div class="skill-item">
-                        <h3>JavaScript</h3>
-                        <p>動きの実装可能</p>
+                    <div class="tab-content" id="design">
+                        <div class="skill-list">
+                            <ul>
+                                <li>Figma</li>
+                                <li>Illustrator</li>
+                                <li>Photoshop</li>
+                            </ul>
+
+                            <div class="skill-detail">
+                                <p>✔ ワイヤーフレーム作成 / デザインカンプ制作</p>
+                                <p>✔ バナー制作 / アイコン制作</p>
+                                <p>✔ 画像加工 / 切り抜き / 色調補正</p>
+                            </div>
+                        </div>
                     </div>
 
-                    <div class="skill-item">
-                        <h3>Figma</h3>
-                        <p>デザイン制作</p>
+                    <div class="tab-content" id="tool">
+                        <div class="skill-list">
+                            <ul>
+                                <li>GitHub</li>
+                                <li>VS Code</li>
+                            </ul>
+
+                            <div class="skill-detail">
+                                <p>✔ コミット / ブランチ作成 / Pages公開</p>
+                                <p>✔ コーディング / 開発環境構築</p>
+                            </div>
+                        </div>
                     </div>
 
-                    <div class="skill-item">
-                        <h3>GitHub</h3>
-                        <p>バージョン管理</p>
-                    </div>
-
-                    <div class="skill-item">
-                        <h3>GitHub</h3>
-                        <p>バージョン管理</p>
-                    </div>
-
-                    <div class="skill-item">
-                        <h3>GitHub</h3>
-                        <p>バージョン管理</p>
-                    </div>
-
-
-                </div>
+                </section>
 
             </div>
         </section>
@@ -151,7 +167,7 @@
 
 
         <section id="work">
-            <div class="work-hero">
+            <div class="work-hero" id="work-concept">
 
                 <div class="work-text">
 
@@ -183,7 +199,7 @@
 
             <div class="work-info">
 
-                <article class="card">
+                <article class="card" id="work-project">
                     <h3>プロジェクト概要</h3>
 
                     <ul>
@@ -209,7 +225,7 @@
                     </ul>
                 </article>
 
-                <article class="card">
+                <article class="card" id="work-ingenuity">
                     <h3>工夫した点</h3>
 
                     <ul class="check-list">
@@ -221,7 +237,7 @@
                     </ul>
                 </article>
 
-                <article class="card">
+                <article class="card" id="work-technology">
 
                     <h3>使用技術</h3>
 
@@ -250,8 +266,10 @@
 
 
     </main>
-
+    <script src="js/jquery-3.4.1.min.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+<script src="js/main.js"></script>
 </body>
-<script src="main.js"></script>
+
 
 </html>
