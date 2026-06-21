@@ -358,6 +358,14 @@ main{
 
 /* skills */
 
+.tab-content{
+    display: none;
+}
+
+.tab-btn.active{
+    display: block;
+}
+
 
 .section-title{
     display:flex;
@@ -384,6 +392,20 @@ main{
 
 
 
+.tab-bg{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: calc(100%/3);
+    height: 100%;
+
+    background: #2f343d;
+
+    transition: transform .5s ease;
+    z-index: 2;
+}
+
+
 .skills{
     border:1px solid #e5e5e5;
     border-radius:12px;
@@ -396,11 +418,17 @@ main{
 }
 
 .skill-tabs{
+    position: relative;
     display:flex;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
 }
 
 .tab-btn{
     flex:1;
+    position: relative;
+    z-index: 2;
     padding:18px;
     border:none;
     background:#f7f7f7;
@@ -410,7 +438,7 @@ main{
 }
 
 .tab-btn.active{
-    background:#2f343d;
+    background: transparent;
     color:#fff;
 }
 
@@ -491,6 +519,29 @@ header ul {
     align-items: flex-start;
     gap: 220px;
 
+}
+
+header li{
+    display: flex;
+    flex-direction: column;
+    align-items: self-start;
+}
+
+header li span{
+    width: 100%;
+    height: 20px;
+
+    margin-top: -8px;
+
+    background: #fff;
+    transition: .3s;
+
+}
+
+header li:hover span{
+    height: 3px;
+    
+    
 }
 
 header a {

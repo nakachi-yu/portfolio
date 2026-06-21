@@ -1,30 +1,24 @@
-const tabs = document.querySelectorAll(".tab-btn");
-const contents = document.querySelectorAll(".tab-content");
-
-tabs.forEach(tab => {
-
-    tab.addEventListener("click", () => {
-
-        tabs.forEach(btn => {
-            btn.classList.remove("active");
-        });
-
-        contents.forEach(content => {
-            content.classList.remove("active");
-        });
-
-        tab.classList.add("active");
-
-        document
-            .getElementById(tab.dataset.tab)
-            .classList.add("active");
-
-    });
-
-});
 
 
 $(document).ready(function () {
+
+
+    $('.tab-btn').on('mouseenter click', function(){
+
+    const index = $(this).index() - 1;
+
+    $('.tab-bg').css(
+        'transform',
+        `translateX(${index * 100}%)`
+    );
+
+    $('.tab-btn').removeClass('active');
+    $('.tab-content').removeClass('active');
+
+    $(this).addClass('active');
+    $('#' + $(this).data('tab')).addClass('active');
+
+});
 
     // =============================================================
     // ABUTクリック
