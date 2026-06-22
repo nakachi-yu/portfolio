@@ -1,30 +1,113 @@
 
+console.log('yomikomi')
+
 
 $(document).ready(function () {
+    console.log('yomikomi443')
 
 
-    $('.tab-btn').on('mouseenter click', function(){
 
-    const index = $(this).index() - 1;
+    console.log('yomikomi444')
 
-    $('.tab-bg').css(
-        'transform',
-        `translateX(${index * 100}%)`
-    );
+    $('.loading-title-mask').animate({
 
-    $('.tab-btn').removeClass('active');
-    $('.tab-content').removeClass('active');
+        width: '100%'
 
-    $(this).addClass('active');
-    $('#' + $(this).data('tab')).addClass('active');
+    }, 600, function () {
 
-});
+        $('.loading-title-text').css('opacity', '1');
+
+        $('.loading-title-mask').animate({
+
+            right: '100%',
+            width: '0%'
+
+        }, 600);
+
+    });
+
+    // --------------------
+    // サブタイトル帯
+    // --------------------
+
+    setTimeout(function () {
+
+        $('.loading-sub-mask').animate({
+
+            width: '100%'
+
+            }, 600, function () {
+
+                $('.loading-sub-text').css('opacity', '1');
+
+                $('.loading-sub-mask').animate({
+
+                    right: '100%',
+                    width: '0%'
+
+                }, 600);
+
+                setTimeout(function () {
+                    $('#loading').animate({
+
+                        right: '100%',
+                        width: '20%',
+
+                    }, 600, function () {
+
+                        $('.loading-title-hide').addClass('active');
+
+                        $('#loading').animate({
+                            
+                            background: 'transparent'
+                        }, 8000,function(){
+                            
+                            $('#loading').css('display', 'none');
+                        });
+                    });
+
+                }, 1500);
+
+                
+
+        });
+
+    }, 300);
+
+
+
+
+
+
+    $('.tab-btn').on('mouseenter click', function () {
+
+        const index = $(this).index() - 1;
+
+        $('.tab-bg').css(
+            'transform',
+            `translateX(${index * 100}%)`
+        );
+
+        $('.tab-btn').removeClass('active');
+        $('.tab-content').removeClass('active');
+
+        $(this).addClass('active');
+        $('#' + $(this).data('tab')).addClass('active');
+
+    });
 
     // =============================================================
     // ABUTクリック
     // =============================================================
 
     $('.about').on('click', function () {
+
+
+        $('header li').removeClass('active');
+        $(this).addClass('active');
+
+        // WORK表示処理
+
 
         // Workを逆再生
         $('#work-concept,#work-project,#work-ingenuity,#work-technology')
@@ -80,10 +163,13 @@ $(document).ready(function () {
     });
 
     // =============================================================
-    // ABUTクリック
+    // workクリック
     // =============================================================
 
     $('.work').click(function () {
+
+        $('header li').removeClass('active');
+        $(this).addClass('active');
 
         // aboutを逆再生
         $('#profile-my,#profile-career,#profile-skills')
