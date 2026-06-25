@@ -1,7 +1,5 @@
 $(document).ready(function () {
 
-
-
     // --------------------
     // タイトル白帯（左から右のマスク）
     // --------------------
@@ -305,27 +303,21 @@ $(document).ready(function () {
     // ABUTのアニメーション
     // =============================================================
 
-
     // --------------------
     // ABUTクリックアニメーション
     // --------------------
-
     $('.about').on('click', function () {
-
         showAbout();
-
     });
-
 
     // --------------------
     // ABOUTクリック関数設定
     // --------------------
     function showAbout() {
 
+        // WORK表示処理
         $('header li').removeClass('active');
         $('.about').addClass('active');
-
-        // WORK表示処理
 
 
         // Workを逆再生
@@ -357,6 +349,7 @@ $(document).ready(function () {
         }, 200);
 
 
+        // 経歴アニメーション
         $('.timeline').removeClass('active');
         $('.timeline li').removeClass('show');
 
@@ -387,13 +380,9 @@ $(document).ready(function () {
     // --------------------
     // WORKクリックアニメーション
     // --------------------
-
     $('.work').click(function () {
-
         showWork();
-
     });
-
 
     // --------------------
     // WORKクリック関数設定
