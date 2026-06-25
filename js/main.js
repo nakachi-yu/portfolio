@@ -36,39 +36,94 @@ $(document).ready(function () {
 
             width: '100%'
 
-            }, 600, function () {
+        }, 600, function () {
 
-                $('.loading-sub-text').css('opacity', '1');
+            $('.loading-sub-text').css('opacity', '1');
 
-                $('.loading-sub-mask').animate({
+            $('.loading-sub-mask').animate({
+
+                right: '100%',
+                width: '0%'
+
+            }, 600);
+
+            setTimeout(function () {
+                $('#loading').animate({
 
                     right: '100%',
-                    width: '0%'
+                    width: '20%',
 
-                }, 600);
+                }, 600, function () {
 
-                setTimeout(function () {
+                    $('.loading-title-hide').addClass('active');
+
                     $('#loading').animate({
 
-                        right: '100%',
-                        width: '20%',
+                        background: 'transparent'
+                    }, 800, function () {
 
-                    }, 600, function () {
+                        $('.loading-title-text').css('opacity', '0');
+                        $('.loading-sub-text').css('opacity', '0');
 
-                        $('.loading-title-hide').addClass('active');
+                        $('.loading-title-hide').addClass('end');
+                        $('.loading-sub-hide').addClass('end');
 
-                        $('#loading').animate({
-                            
-                            background: 'transparent'
-                        }, 8000,function(){
-                            
+                        setTimeout(function () {
+
                             $('#loading').css('display', 'none');
-                        });
+
+                        }, 800);
+
                     });
+                });
 
-                }, 1500);
+            }, 1500);
 
-                
+
+
+
+            // ローディング終了後に実行
+
+            // TOP
+            setTimeout(function () {
+
+                $('header li').eq(0).find('span')
+                    .addClass('show');
+
+            }, 3500);
+
+            // ABOUT
+            setTimeout(function () {
+
+                $('header li').eq(1).find('span')
+                    .addClass('show');
+
+            }, 3500);
+
+            // WORKS
+            setTimeout(function () {
+
+                $('header li').eq(2).find('span')
+                    .addClass('show');
+
+            }, 3500);
+
+            // 文字表示
+            setTimeout(function () {
+
+                $('header a').addClass('show');
+
+            }, 3900);
+
+            // 白帯を下線にする
+
+            setTimeout(function () {
+
+                $('header li span').addClass('hide');
+
+            }, 4500);
+
+
 
         });
 
@@ -76,6 +131,28 @@ $(document).ready(function () {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
 
 
 

@@ -265,10 +265,10 @@ main{
 
 
 .card{
-    background:#fff;
     border:1px solid #ececec;
     border-radius:12px;
     padding:40px;
+    background: rgba(255, 255, 255, 0.9);
 }
 
 /* profile */
@@ -658,7 +658,72 @@ header a {
 
 /* ----scroll---- */
 
+header li{
+    position: relative;
+    overflow: visible;
 
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+header a{
+    color:#fff;
+    text-decoration:none;
+
+    position:relative;
+    z-index:1;
+
+    opacity:0;
+}
+
+header li span{
+    position:absolute;
+
+    left:0;
+    bottom:0%;
+
+    width:100%;
+    height:0%;
+
+    background:#fff;
+
+    z-index:2;
+}
+
+
+header li span.show{
+    bottom:0;
+    height:100%;
+    transition:.9s ease;
+}
+
+
+header li span.hide{
+    height:40%;
+    bottom:-30%;
+
+    transition:.5s ease;
+}
+
+
+header a.show{
+    opacity:1;
+
+    transition:.3s;
+}
+
+
+header li:hover span{
+    height:3px;
+    bottom: 0;
+    transition:.3s;
+}
+
+header li.active span{
+    height:3px;
+}
 
 /* ----profile---- */
 
