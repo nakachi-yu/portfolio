@@ -147,6 +147,7 @@ $(document).ready(function () {
         // ==========================
         // ローディング初期化
         // ==========================
+        $('#work').css('display','none');
 
         $('#loading').css({
             display: 'flex',
