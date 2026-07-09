@@ -587,23 +587,63 @@ main {
     color: #222;
 }
 
-#Learning .skill-list{
+#Learning .skill-list {
     display: flex;
     flex-direction: column;
-    gap: 20px;
 }
 
-#Learning .skill-list img{
+#Learning .skill-list img {
     width: 20%;
 }
 
-#Learning .skill-list p{
+#Learning .skill-list p {
+    margin-top: 30px;
     margin-bottom: 0;
+    text-align: center;
 }
 
-#Learning .skill-list ul{
+#Learning .skill-list ul {
     border-right: 0px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    white-space: wrap;
 }
+
+#Learning .skill-list li {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    position: relative;
+}
+
+#Learning .skill-list li:not(:last-child)::after{
+    content: "";
+  border-style: solid;
+  border-top: 15px solid transparent;
+  border-bottom: 15px solid transparent;
+  border-left: 25px solid #555555;
+  border-right: 0;
+
+  position: absolute;
+  right: -35px;
+  top: 50%;
+
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: all 0.5s ;
+}
+
+#Learning .skill-list li:not(:last-child).show::after{
+    opacity: 1;
+    transform: translateX(0);
+}
+
 
 .skill-list ul {
     list-style: none;
@@ -624,6 +664,29 @@ main {
 .skill-list img {
     width: 20%;
 }
+
+
+#Learning .number {
+    background-color: #222;
+    color: #ffffff;
+    font-size: large;
+    padding: 5px 11px;
+    border-radius: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* .css3画像 */
 .css3 img {
