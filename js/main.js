@@ -357,6 +357,10 @@ $(document).ready(function () {
         setTimeout(function () {
 
             $('.timeline').addClass('active');
+            $('#profile-span span').css({
+                width: '100%' ,
+                transition: 'width 2s ease-in-out'
+            });
 
             $('.timeline li').each(function (index) {
 
