@@ -336,10 +336,49 @@ main {
     margin-bottom: 10px;
 }
 
-.job {
-    font-size: 24px;
-    margin-bottom: 30px;
+.profile-text-title {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+
+    margin-bottom: 20px;
 }
+
+#job {
+    font-size: 24px;
+    margin-bottom: 0px;
+}
+
+.profile-text p {
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+#profile-span {
+    font-size: 18px;
+    text-shadow: 0px 1.5px 0px rgb(255, 255, 255);
+    font-weight: bold;
+
+    color: #222;
+    margin-block: 15px;
+
+    position: relative;
+}
+
+#profile-span span {
+    background-color: #dbdbdb;
+    width: 0%;
+    height: 40%;
+
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    z-index: -1;
+}
+
+
+
 
 /* timeline */
 
@@ -450,9 +489,6 @@ main {
 
 /* skills */
 
-.tab-content {
-    display: none;
-}
 
 .tab-btn.active {
     display: block;
@@ -551,6 +587,64 @@ main {
     color: #222;
 }
 
+#Learning .skill-list {
+    display: flex;
+    flex-direction: column;
+}
+
+#Learning .skill-list img {
+    width: 20%;
+}
+
+#Learning .skill-list p {
+    margin-top: 30px;
+    margin-bottom: 0;
+    text-align: center;
+}
+
+#Learning .skill-list ul {
+    border-right: 0px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    white-space: wrap;
+}
+
+#Learning .skill-list li {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    position: relative;
+}
+
+#Learning .skill-list li:not(:last-child)::after{
+    content: "";
+  border-style: solid;
+  border-top: 15px solid transparent;
+  border-bottom: 15px solid transparent;
+  border-left: 25px solid #555555;
+  border-right: 0;
+
+  position: absolute;
+  right: -35px;
+  top: 50%;
+
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: all 0.5s ;
+}
+
+#Learning .skill-list li:not(:last-child).show::after{
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
 .skill-list ul {
     list-style: none;
     padding: 0;
@@ -570,6 +664,29 @@ main {
 .skill-list img {
     width: 20%;
 }
+
+
+#Learning .number {
+    background-color: #222;
+    color: #ffffff;
+    font-size: large;
+    padding: 5px 11px;
+    border-radius: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* .css3画像 */
 .css3 img {
@@ -591,22 +708,24 @@ main {
 }
 
 
-.work-url .profile-url{
+.work-url .profile-url {
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
 
-.work-url img{
+.work-url img {
     width: 25px;
     height: 25px;
 }
-.profile-url img{
+
+.profile-url img {
     width: 20px;
     height: 20px;
 }
 
-.work-url, .profile-url {
+.work-url,
+.profile-url {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -615,16 +734,17 @@ main {
     padding-block: 10px;
     box-shadow: 0px 5px 15px 0px rgba(0, 0, 0, 0.35);
 
-    width: fit-content;    
+    width: fit-content;
 }
 
-.work-url:hover, .profile-url:hover{
+.work-url:hover,
+.profile-url:hover {
     box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 0.35);
 
     transform: translateY(5px);
     transition: all 0.3s;
 
-    
+
 }
 
 .work-url {
@@ -633,7 +753,7 @@ main {
     color: #fff;
 }
 
-.profile-url{
+.profile-url {
     background-color: rgb(36, 36, 36);
     color: #fff;
 }

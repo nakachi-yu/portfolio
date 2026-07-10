@@ -147,7 +147,7 @@ $(document).ready(function () {
         // ==========================
         // ローディング初期化
         // ==========================
-        $('#work').css('display','none');
+        $('#work').css('display', 'none');
 
         $('#loading').css({
             display: 'flex',
@@ -357,6 +357,10 @@ $(document).ready(function () {
         setTimeout(function () {
 
             $('.timeline').addClass('active');
+            $('#profile-span span').css({
+                width: '100%',
+                transition: 'width 2s ease-in-out'
+            });
 
             $('.timeline li').each(function (index) {
 
@@ -373,6 +377,34 @@ $(document).ready(function () {
         }, 700);
 
     }
+
+    // --------------------
+    // これからの学習クリック・ホバーアニメーション
+    // --------------------
+
+    
+$("#Learning-btn").on("mouseenter click", function () {
+
+    // 一度リセット    
+    $("#Learning .skill-list li").removeClass('show');
+
+    // 順番に表示
+    $("#Learning .skill-list li").each(function(index){
+
+        const item = $(this);
+
+        setTimeout(function(){
+
+            item.addClass("show");
+
+        }, index * 200);
+
+    });
+
+
+});
+
+
 
     // =============================================================
     // workのアニメーション
@@ -429,7 +461,7 @@ $(document).ready(function () {
 
 
 
-// =============================================================
+    // =============================================================
     // タブレットとスマホのアニメーション
     // =============================================================
 
