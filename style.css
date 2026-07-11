@@ -575,6 +575,7 @@ main {
 .tab-content {
     display: none;
     padding: 30px;
+
 }
 
 .tab-content.active {
@@ -582,38 +583,41 @@ main {
 }
 
 .skill-list {
-display: flex;
-flex-direction: column;
-justify-content: center;
-align-items: flex-start;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
 }
 
-.skill-list li span{
-color: #222;
+.skill-list li span {
+    color: #222;
 
-width: 79px;
+    width: 79px;
 
-font-weight: 600;
+    font-weight: 600;
 
-display: flex;
-flex-direction: column;
-justify-content: center;
-align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 
 }
 
-#language .skill-list li:last-child img{
+#language .skill-list li:last-child img {
     width: 69px;
     margin-left: 10px;
 }
 
-.jquery{
+#tool .skill-list li:first-child span {
+    margin-left: 20px;
+}
+
+.jquery {
     width: 80px;
 }
 
 #Learning .skill-list {
-    display: flex;
-    flex-direction: column;
+    align-items: center;
 }
 
 #Learning .skill-list img {
@@ -648,24 +652,31 @@ align-items: center;
     width: 200px;
 }
 
-#Learning .skill-list li:not(:last-child)::after{
-    content: "";
-  border-style: solid;
-  border-top: 15px solid transparent;
-  border-bottom: 15px solid transparent;
-  border-left: 25px solid #555555;
-  border-right: 0;
-
-  position: absolute;
-  right: -35px;
-  top: 50%;
-
-  opacity: 0;
-  transform: translateX(-10px);
-  transition: all 0.5s ;
+.skill-list{
+    max-width: 1347px;
+    height: 260px;
+    overflow-x: auto;
+    
 }
 
-#Learning .skill-list li:not(:last-child).show::after{
+#Learning .skill-list li:not(:last-child)::after {
+    content: "";
+    border-style: solid;
+    border-top: 15px solid transparent;
+    border-bottom: 15px solid transparent;
+    border-left: 25px solid #555555;
+    border-right: 0;
+
+    position: absolute;
+    right: -35px;
+    top: 50%;
+
+    opacity: 0;
+    transform: translateX(-10px);
+    transition: all 0.5s;
+}
+
+#Learning .skill-list li:not(:last-child).show::after {
     opacity: 1;
     transform: translateX(0);
 }
@@ -675,6 +686,7 @@ align-items: center;
     list-style: none;
     padding: 0;
     margin: 0;
+    width: 100%;
 }
 
 
@@ -698,20 +710,21 @@ align-items: center;
     background-color: #222;
     color: #ffffff;
     font-size: large;
-    padding: 5px 11px;
+    width: 37px;
+    height: 35px;
     border-radius: 100%;
 }
 
 
 
 
-.skill-list span p{
+.skill-list span p {
     margin-bottom: 25px;
     line-height: 1.8;
     font-weight: 400;
 }
 
-    
+
 
 
 
@@ -721,7 +734,7 @@ align-items: center;
 
 
 /* .css3画像 */
-#css3{
+#css3 {
     flex-shrink: 0;
 }
 
