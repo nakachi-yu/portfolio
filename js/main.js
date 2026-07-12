@@ -404,6 +404,12 @@ $("#Learning-btn").on("mouseenter click", function () {
 
 });
 
+document.querySelectorAll('*').forEach(el => {
+  if (el.offsetWidth > document.documentElement.clientWidth) {
+    console.log(el);
+  }
+});
+
 
 
     // =============================================================
