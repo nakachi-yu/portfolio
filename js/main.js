@@ -129,9 +129,37 @@ $(document).ready(function () {
         $('.tab-content').removeClass('active');
 
         $(this).addClass('active');
+        // idで探している
         $('#' + $(this).data('tab')).addClass('active');
 
     });
+
+
+    // =============================================================
+    // workのペットシッターのボタンクリックアニメーション
+    // =============================================================
+    $(function () {
+
+        // 初期表示の設定
+
+        $('.work-moc button').on('click', function () {
+            // クリックされたタブのdata-tab属性の値を取得
+            let target = $(this).data('tab');
+
+            // ボタンのactiveクラスを切り替え
+            $('.work-moc ul li button').removeClass('active');
+
+            // タブのactiveクラスを切り替え
+            $('.pc-screen > img,.sp-screen > img').removeClass('active');
+            $(this).addClass('active');
+
+            // コンテンツの表示/非表示を切り替え
+            $('.pc-screen > img,.sp-screen > img').removeClass('active');
+            // data-contentで探している
+            $(`[data-content="${target}"]`).addClass('active');
+        });
+    });
+
 
 
     // =============================================================
@@ -382,33 +410,33 @@ $(document).ready(function () {
     // これからの学習クリック・ホバーアニメーション
     // --------------------
 
-    
-$("#Learning-btn").on("mouseenter click", function () {
 
-    // 一度リセット    
-    $("#Learning .skill-list li").removeClass('show');
+    $("#Learning-btn").on("mouseenter click", function () {
 
-    // 順番に表示
-    $("#Learning .skill-list li").each(function(index){
+        // 一度リセット    
+        $("#Learning .skill-list li").removeClass('show');
 
-        const item = $(this);
+        // 順番に表示
+        $("#Learning .skill-list li").each(function (index) {
 
-        setTimeout(function(){
+            const item = $(this);
 
-            item.addClass("show");
+            setTimeout(function () {
 
-        }, index * 200);
+                item.addClass("show");
+
+            }, index * 200);
+
+        });
+
 
     });
 
-
-});
-
-document.querySelectorAll('*').forEach(el => {
-  if (el.offsetWidth > document.documentElement.clientWidth) {
-    console.log(el);
-  }
-});
+    document.querySelectorAll('*').forEach(el => {
+        if (el.offsetWidth > document.documentElement.clientWidth) {
+            console.log(el);
+        }
+    });
 
 
 
