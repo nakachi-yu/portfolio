@@ -11,9 +11,9 @@
     box-sizing: border-box;
 }
 
-body{
-    overflow-x: hidden;
-    overflow-y: hidden;
+body {
+      overflow-x: auto;
+    overflow-y: auto;
 }
 
 img {
@@ -30,7 +30,8 @@ main {
 }
 
 
-#work,#profile {
+#work,
+#profile {
     width: 90%;
     height: 90%;
 }
@@ -247,6 +248,7 @@ nav ul {
 
 main {
     margin-left: var(--sidebar-width);
+
 
     height: 100vh;
 
@@ -656,11 +658,11 @@ main {
     width: 210px;
 }
 
-.skill-list{
+.skill-list {
     width: 100%;
     height: 200px;
     overflow-y: auto;
-    overflow-x: hidden;    
+    overflow-x: hidden;
 }
 
 #Learning .skill-list li:not(:last-child)::after {
@@ -752,23 +754,18 @@ main {
 #work-technology ul {
     display: flex;
     flex-wrap: wrap;
-    /* display: grid;
-    grid-template-columns: repeat(2, 1fr); */
+
 }
 
 
-/* .work-home-url, .work-cat-url, .profile-url {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-} */
+
 
 .work-home-url img {
     width: 25px;
     height: 25px;
 }
 
-.work-cat-url img{
+.work-cat-url img {
     width: 35px;
     height: 35px;
 }
@@ -791,19 +788,19 @@ main {
     width: fit-content;
 }
 
-.work-cat-url{
-  display: flex;
-  align-items: center;
-  justify-content: center;
+.work-cat-url {
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
-  border-radius: 10px;
+    border-radius: 10px;
     padding-inline: 20px;
     padding-block: 10px;
-  box-shadow: inset 0px 0px 20px 0px rgba(0, 0, 0, 0.3);
-  width: fit-content;
+    box-shadow: inset 0px 0px 20px 0px rgba(0, 0, 0, 0.3);
+    width: fit-content;
 }
 
-.work-cat-url span{
+.work-cat-url span {
     background-color: #fff;
     color: rgba(220, 169, 207, 1);
     padding-inline: 10px;
@@ -815,7 +812,8 @@ main {
 }
 
 
-.work-home-url:hover,.work-moc ul li button:hover,
+.work-home-url:hover,
+.work-moc ul li button:hover,
 .profile-url:hover {
     box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 0.35);
 
@@ -823,7 +821,7 @@ main {
     transition: all 0.2s;
 }
 
-.work-moc ul li button:hover{
+.work-moc ul li button:hover {
     background-color: rgb(146, 98, 112);
     color: #fff;
     transition: all 0.2s;
@@ -837,7 +835,7 @@ main {
 }
 
 .work-cat-url {
-     background-color:   rgba(243, 170, 196, 1);
+    background-color: rgba(243, 170, 196, 1);
     white-space: nowrap;
     color: #3f3f3f;
 }
@@ -1018,10 +1016,30 @@ header li.active span {
 /* ------------------------------------------------------------------------ */
 
 
+
+
+
+.swiper{
+    width: 100%;
+    height: 100%;
+}
+
+
+
+
+.work-portfolio-home{
+    display: block;
+}
+.work-portfolio-cat{
+    display: block;
+}
+
+
 #work {
-    
-        width: 90%;
+    display: flex;
+    width: 90%;
     height: 90%;
+
 }
 
 #work-concept,
@@ -1038,7 +1056,7 @@ header li.active span {
 
 #work-project {
     transform: translateX(-1200px);
-    
+
 }
 
 #work-ingenuity {
@@ -1049,6 +1067,15 @@ header li.active span {
 #work-technology {
 
     transform: translateX(1200px);
+}
+
+
+.work-portfolio-cat #work-concept,
+.work-portfolio-cat #work-project,
+.work-portfolio-cat #work-ingenuity,
+.work-portfolio-cat #work-technology{
+    opacity: 1;
+    transform: translate(0);
 }
 
 #work-concept.show,
@@ -1069,9 +1096,9 @@ header li.active span {
 }
 
 
-.work-moc ul{
+.work-moc ul {
     display: grid;
-    grid-template-columns:repeat(4,1fr) ;
+    grid-template-columns: repeat(4, 1fr);
 
 
     display: flex;
@@ -1083,7 +1110,7 @@ header li.active span {
     /* width: 1500px; */
 }
 
-.work-moc ul li button{
+.work-moc ul li button {
     width: 130px;
     height: 40px;
 
@@ -1092,7 +1119,7 @@ header li.active span {
     color: #222;
     font-weight: 600;
     font-size: 16px;
-    background-color:rgb(238, 152, 178);
+    background-color: rgb(238, 152, 178);
     border-radius: 10px;
     overflow: hidden;
 
@@ -1100,7 +1127,7 @@ header li.active span {
     box-shadow: 0px 5px 5px 0px rgba(0, 0, 0, 0.35);
 }
 
-.work-moc ul li button.active{
+.work-moc ul li button.active {
     background-color: rgb(146, 98, 112);
     color: #fff;
     box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 0.35);
@@ -1109,11 +1136,14 @@ header li.active span {
 }
 
 
-.pc-screen > img,.sp-screen > img{
-  display: none;
+.pc-screen>img,
+.sp-screen>img {
+    display: none;
 }
-.pc-screen > img.active, .sp-screen > img.active{
-  display: block;
+
+.pc-screen>img.active,
+.sp-screen>img.active {
+    display: block;
 }
 
 
@@ -1147,6 +1177,9 @@ header li.active span {
 
     height: 60%;
 }
+
+
+
 
 
 .work-text h1 {
