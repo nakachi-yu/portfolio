@@ -11,277 +11,261 @@
     box-sizing: border-box;
 }
 
+
 body {
-      overflow-x: auto;
-    overflow-y: auto;
+    /* スクロールバー */
+    overflow-x: hidden;
+    overflow-y: hidden;
+
+    /* 文字 */
+    font-family: 'Noto Sans JP', sans-serif;
+    color: #222;
+
+    /* 見た目 */
+    background: #f7f7f7;
 }
 
 img {
+    /* サイズ */
     width: 100%;
+
+    /* flex/Grid */
+    display: block;
 }
 
 
 main {
-    height: 100vh;
-    /* position: relative; */
-    margin-left: var(--sidebar-width);
+    /* 見た目 */
     background-color: #ffffff;
 
+    /* サイズ */
+    height: 100vh;
+
+    /* ヘッダーとかぶらないようにする設定 */
+    margin-left: var(--sidebar-width);
+
+    /* 余白 */
+    margin-left: var(--sidebar-width);
+    padding: 60px;
+
+    /* サイズ */
+    height: 100vh;
+
+    /* flex/Grid */
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 
-#work,
-#profile {
+section {
+    /* サイズ */
     width: 90%;
     height: 90%;
+
+    /* flex/Grid */
+    display: block;
 }
 
-.hidden {
-    display: none;
+a {
+    /* 文字 */
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    /* 文字 */
+    list-style: none;
+}
+
+:root {
+    /* サイズ */
+    --sidebar-width: 20%;
 }
 
 /* ------------------------------------------------------------------------ */
 /* ----loading---- */
 /* ------------------------------------------------------------------------ */
 
-
+/* ---------<<<全体>>>--------- */
 #loading {
-    position: fixed;
-    inset: 0;
+    /* 見た目 */
     background: #252525;
-
-    width: 100%;
-
     opacity: 1;
 
+    /* サイズ */
+    width: 100%;
+    height: 100vh;
+
+    /* flex/Grid */
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     gap: 16px;
 
+    /* 配置 */
+    position: fixed;
+    inset: 0;
     z-index: 9999;
 }
 
+/* ---------<<<白帯>>>--------- */
 .loading-title,
 .loading-sub {
+    /* 配置 */
     position: relative;
+
+    /* スクロールバー */
     overflow: hidden;
 }
 
+/* ---------<<<白文字>>>--------- */
 .loading-title-text,
 .loading-sub-text {
+    /* 文字 */
+    white-space: nowrap;
+
+    /* 見た目 */
     color: #fff;
     opacity: 0;
 
+    /* 配置 */
     position: relative;
     z-index: 1;
-
-    white-space: nowrap;
 }
 
 .loading-title-text {
+    /* 文字 */
     font-size: 32px;
 }
 
 .loading-sub-text {
+    /* 文字 */
     font-size: 32px;
     text-align: center;
 }
 
+/* ---------<<<縮んだ後の白帯>>>--------- */
 .loading-title-mask,
 .loading-sub-mask {
+    /* 配置 */
     position: absolute;
     top: 0;
     left: 0;
+    z-index: 2;
 
+    /* サイズ */
     width: 0;
     height: 100%;
 
+    /* 見た目 */
     background: #fff;
-
-    z-index: 2;
 }
 
-
+/* ---------<<<下部の白線>>>--------- */
 .loading-title-hide {
+    /* 配置 */
     position: absolute;
     left: 0;
     bottom: 0;
+    z-index: 4;
 
+    /* サイズ */
     width: 100%;
     height: 0%;
 
+    /* 見た目 */
     background: #fff;
 
-    z-index: 4;
-
+    /* アニメーション */
     transition: .8s;
 }
 
 .loading-title-hide.active {
+    /* 配置 */
     bottom: 0;
+
+    /* サイズ */
     height: 100%;
 }
 
 
 .loading-title-hide.end,
 .loading-sub-hide.end {
+    /* アニメーション */
     transform: scaleY(0);
-
     transform-origin: bottom;
-
     transition: .8s ease;
 }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* ------------------------------------------------------------------------ */
-/* ----loading-text---- */
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-.title {
-    font-size: clamp(24px, 5vw, 64px);
-    margin-bottom: 20px;
-
-    display: none;
-}
-
+/* ----HEADER---- */
 /* ------------------------------------------------------------------------ */
-/* ----profile---- */
-/* ------------------------------------------------------------------------ */
-
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: 'Noto Sans JP', sans-serif;
-    background: #f7f7f7;
-    color: #222;
-    
-}
-
-img {
-    width: 100%;
-    display: block;
-}
-
-a {
-    text-decoration: none;
-    color: inherit;
-}
-
-ul {
-    list-style: none;
-}
-
-:root {
-    --sidebar-width: 20%;
-}
-
-/* sidebar */
 
 header {
-    position: fixed;
-    z-index: 2;
-    top: 0;
-    left: 0;
-    width: var(--sidebar-width);
-    height: 100vh;
+    /* 見た目 */
     background: #252525;
+
+    /* 文字 */
     color: #fff;
 
+    /* サイズ */
+    width: var(--sidebar-width);
+    height: 100vh;
+
+
+    /* 余白 */
+    padding: 70px 35px;
+
+    /* flex/Grid */
     display: flex;
     flex-direction: column;
     justify-content: space-between;
 
-    padding: 70px 35px;
-
-    width: 20%;
+    /* 配置 */
+    position: fixed;
+    z-index: 2;
+    top: 0;
+    left: 0;
 }
 
 
 nav ul {
+    /* flex/Grid */
     display: flex;
     flex-direction: column;
     gap: 30px;
 }
 
 .active {
+    /* 文字 */
     color: #3f3f3f;
 }
 
-#work {
-    height: 90%;
-}
+/* ------------------------------------------------------------------------ */
+/* ----ABOUT---- */
+/* ------------------------------------------------------------------------ */
 
-/* main */
-
-main {
-    margin-left: var(--sidebar-width);
-
-
-    height: 100vh;
-
-    padding: 60px;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-section{
-    width: 100%;
-    display: block;
-}
-
+/* ---------<<<ABOUTの上部>>>--------- */
 .about-grid {
+    /* サイズ */
+    width: 100%;
+
+    /* flex/Grid */
     display: grid;
     grid-template-columns: 70% 30%;
-
-
-    width: 100%;
 }
 
+/* ----<ABOUTの上部の余白>---- */
 .about-grid article:first-child {
+    /* 余白 */
     margin-right: 30px;
 }
 
-
-
 .card {
+    /* 見た目 */
     border: 1px solid #ececec;
     border-radius: 12px;
     padding: 40px;
@@ -295,90 +279,132 @@ section{
 #profile-my,
 #profile-career,
 #profile-skills {
+    /* 見た目 */
     opacity: 1;
+
+    /* アニメーション */
     transition: all 2s cubic-bezier(.22, 1, .36, 1);
 }
 
 #profile-my {
+    /* アニメーション */
     transform: translateX(-2200px);
 }
 
 #profile-career {
+    /* アニメーション */
     transform: translateX(1200px);
 }
 
 #profile-skills {
-
+    /* アニメーション */
     transform: translateY(1200px);
 }
 
+#profile {
+    /* 見た目 */
+    display: none;
+}
 
 #work {
+    /* サイズ */
+    height: 90%;
+
+    /* flex/Grid */
     display: none;
+
+    /* 配置 */
     position: relative;
 }
 
 #profile-my.show,
 #profile-career.show,
 #profile-skills.show {
+    /* 見た目 */
     opacity: 1;
+
+    /* アニメーション */
     transform: translate(0);
 }
 
 .profile {
+    /* flex/Grid */
     display: flex;
     gap: 40px;
     align-items: center;
 }
 
 .profile-img {
+    /* サイズ */
     width: 300px;
+
+    /* flex/Grid */
     flex-shrink: 0;
 }
 
 .profile-img img {
+    /* 見た目 */
     border-radius: 10px;
 }
 
 .sub-title {
+    /* flex/Grid */
     display: block;
+
+    /* 文字 */
     font-size: 14px;
     letter-spacing: .15em;
+
+    /* 余白 */
     margin-bottom: 20px;
 }
 
 .profile h2 {
+    /* 文字 */
     font-size: 48px;
+
+    /* 余白 */
     margin-bottom: 10px;
 }
 
 .profile-text-title {
+    /* flex/Grid */
     display: flex;
     justify-content: flex-start;
     align-items: center;
     gap: 20px;
 
+    /* 余白 */
     margin-bottom: 20px;
 }
 
 #job {
+    /* 見た目 */
     font-size: 24px;
+
+    /* 余白 */
     margin-bottom: 0px;
 }
 
 .profile-text p {
+    /* 余白 */
     margin-bottom: 20px;
+
+    /* 文字 */
     line-height: 1.5;
 }
 
 #profile-span {
+    /* 文字 */
     font-size: 18px;
     text-shadow: 0px 1.5px 0px rgb(255, 255, 255);
     font-weight: bold;
-
     color: #222;
+
+    /* 余白 */
     margin-block: 15px;
 
+    /* 配置 */
     position: relative;
 }
 
@@ -1024,13 +1050,14 @@ header li.active span {
 /* ----work---- */
 /* ------------------------------------------------------------------------ */
 
-.work-portfolio-home, .work-portfolio-cat{
+.work-portfolio-home,
+.work-portfolio-cat {
     height: 100%;
 }
 
 
 
-.swiper{
+.swiper {
     width: 100%;
     height: 100%;
 }
@@ -1043,59 +1070,62 @@ header li.active span {
 .swiper-button-next svg,
 .swiper-button-prev svg {
 
-  stroke: #fff;
-  stroke-width: 3;
+    stroke: #fff;
+    stroke-width: 3;
 }
 
 .swiper-button-next,
-.swiper-button-prev{
+.swiper-button-prev {
     padding-block: 15px;
     background-color: #252525;
     border-radius: 100%;
 }
 
 /* ボタンの波紋 */
-.swiper-button-prev::before, .swiper-button-prev::after,
-.swiper-button-next::before, .swiper-button-next::after {
-  content: "";
-  display: block;
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  margin: auto;
-  width: 100%;
-  height: 100%;
-  border: 1px solid #fff;
-  border-radius: 50%;
-  box-sizing: border-box;
-  pointer-events: none;
-  animation: pulsate 2s linear infinite;
+.swiper-button-prev::before,
+.swiper-button-prev::after,
+.swiper-button-next::before,
+.swiper-button-next::after {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    width: 100%;
+    height: 100%;
+    border: 1px solid #fff;
+    border-radius: 50%;
+    box-sizing: border-box;
+    pointer-events: none;
+    animation: pulsate 2s linear infinite;
 }
 
-.swiper-button-prev::after,.swiper-button-next::after{
-  animation-delay: 1s;
+.swiper-button-prev::after,
+.swiper-button-next::after {
+    animation-delay: 1s;
 }
 
 /* ボタンの波紋が広がっていくアニメーション */
 @keyframes pulsate {
-  0% {
-    transform: scale(1);
-    opacity: 1;
-  }
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
 
-  100% {
-    transform: scale(2);
-    opacity: 0;
-  }
-   }
-
-.swiper-button-prev{
-    padding-right:  5px;
+    100% {
+        transform: scale(2);
+        opacity: 0;
+    }
 }
 
-.swiper-button-next{
+.swiper-button-prev {
+    padding-right: 5px;
+}
+
+.swiper-button-next {
     padding-left: 5px;
 }
 
@@ -1141,7 +1171,7 @@ header li.active span {
 .work-portfolio-cat #work-concept,
 .work-portfolio-cat #work-project,
 .work-portfolio-cat #work-ingenuity,
-.work-portfolio-cat #work-technology{
+.work-portfolio-cat #work-technology {
     opacity: 1;
     transform: translate(0);
 }
@@ -1287,13 +1317,13 @@ header li.active span {
 .work-info .card:first-child {
     width: 20%;
     height: 100%;
-        overflow-y: auto;
+    overflow-y: auto;
 }
 
 .work-info .card:nth-child(2) {
     width: 70%;
     height: 100%;
-        
+
     min-height: 0;
 
     overflow-y: auto;
@@ -1302,7 +1332,7 @@ header li.active span {
 .work-info .card:last-child {
     width: 10%;
     height: 100%;
-        overflow-y: auto;
+    overflow-y: auto;
 }
 
 

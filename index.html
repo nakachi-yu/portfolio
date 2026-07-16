@@ -17,6 +17,8 @@
 
 <body>
 
+
+    <!-- ＝＝＝＝＝＝＝＝＝＝＝＝＝＝ローディング＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ -->
     <section id="loading">
 
 
@@ -43,7 +45,7 @@
     </section>
 
 
-
+    <!-- ＝＝＝＝＝＝＝＝＝＝＝＝＝＝ヘッダー＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ -->
     <header>
 
         <nav>
@@ -57,14 +59,9 @@
         <small>&copy; 2026 Portfolio</small>
     </header>
 
-
-
-
-
     <main>
 
-
-
+        <!-- ＝＝＝＝＝＝＝＝＝＝＝＝＝＝PROFILE＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ -->
         <section id="profile">
             <div class="about-grid">
 
@@ -291,12 +288,8 @@
         </section>
 
 
-
-
-
-
+        <!-- ＝＝＝＝＝＝＝＝＝＝＝＝＝＝WORKS＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ -->
         <section id="work">
-
 
             <!-- Slider main container -->
             <div class="swiper">
@@ -432,6 +425,7 @@
                             </div>
                         </div>
                     </div>
+
                     <div class="swiper-slide">
                         <div class="work-portfolio-cat">
                             <div class="work-hero" id="work-concept">
@@ -596,15 +590,10 @@
                     </div>
 
                 </div>
-
-
-
-
             </div>
 
             <!-- If we need pagination -->
             <div class="swiper-pagination"></div>
-
 
             <!-- If we need navigation buttons -->
             <div class="swiper-button-prev"></div>
@@ -612,17 +601,10 @@
 
         </section>
 
-
-
-
-
-
-
-
-
-
-
     </main>
+
+
+    <!-- --------swiper用【script】------- -->
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
     <script>
         const swiper = new Swiper('.swiper', {
@@ -648,12 +630,14 @@
 
         });
     </script>
+
+    <!-- --------jquery------- -->
     <script src="js/three.min.js"></script>
     <script src="js/vanta.waves.min.js"></script>
     <script> VANTA.WAVES({ el: "main", mouseControls: true, touchControls: true, gyroControls: false, minHeight: 200.00, minWidth: 200.00, scale: 1.00, scaleMobile: 1.00, color: 0x2f2f2f, shininess: 13.00, waveHeight: 10.50, waveSpeed: 0.65, zoom: 0.97 }) </script>
-
     <script src="js/jquery-3.4.1.min.js"></script>
     <script src="js/jquery-ui.min.js"></script>
+
     <script src="js/main.js"></script>
 
 </body>

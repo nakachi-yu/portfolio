@@ -78,6 +78,8 @@ $(document).ready(function () {
             // ヘッダーのローディングアニメーション
             // --------------------
 
+             $('#work').css('display', 'none');
+             
             // TOP,ABOUT,WORK
             setTimeout(function () {
 
