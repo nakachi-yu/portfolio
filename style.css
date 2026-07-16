@@ -307,6 +307,7 @@ main {
 
 #work {
     display: none;
+    position: relative;
 }
 
 #profile-my.show,
@@ -1025,6 +1026,31 @@ header li.active span {
 }
 
 
+/* ===========================
+   SVG矢印の色・大きさ・太さ
+=========================== */
+
+.swiper-button-next svg,
+.swiper-button-prev svg {
+
+  stroke: #fff;
+  stroke-width: 3;
+}
+
+.swiper-button-next,
+.swiper-button-prev{
+    padding-block: 15px;
+    background-color: #252525;
+    border-radius: 100%;
+}
+
+.swiper-button-prev{
+    padding-right:  5px;
+}
+
+.swiper-button-next{
+    padding-left: 5px;
+}
 
 
 .work-portfolio-home{
@@ -1042,11 +1068,14 @@ header li.active span {
 
 }
 
+
+
+
 #work-concept,
 #work-project,
 #work-ingenuity,
 #work-technology {
-    opacity: 1;
+    opacity: 0;
     transition: all 2s cubic-bezier(.22, 1, .36, 1);
 }
 
