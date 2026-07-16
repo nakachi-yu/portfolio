@@ -479,7 +479,7 @@
 .swiper-pagination-bullets.swiper-pagination-horizontal,
 .swiper-pagination-custom,
 .swiper-pagination-fraction {
-    bottom: var(--swiper-pagination-bottom, 8px);
+    bottom: var(--swiper-pagination-bottom, -50px);
     left: 0;
     top: var(--swiper-pagination-top, auto);
     width: 100%
@@ -592,7 +592,10 @@
 }
 
 .swiper-pagination-fraction {
-    color: var(--swiper-pagination-fraction-color, inherit)
+    color: #ffffffc9;
+    font-size: 24px;
+    font-weight: 600;
+    
 }
 
 .swiper-pagination-progressbar {
@@ -634,6 +637,11 @@
         width: var(--swiper-pagination-progressbar-size, 4px)
     }
 }
+
+
+
+
+
 
 .swiper-pagination-lock {
     display: none
