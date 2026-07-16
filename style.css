@@ -190,6 +190,7 @@ body {
     font-family: 'Noto Sans JP', sans-serif;
     background: #f7f7f7;
     color: #222;
+    
 }
 
 img {
@@ -242,7 +243,9 @@ nav ul {
     color: #3f3f3f;
 }
 
-
+#work {
+    height: 90%;
+}
 
 /* main */
 
@@ -257,6 +260,11 @@ main {
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+section{
+    width: 100%;
+    display: block;
 }
 
 .about-grid {
@@ -1016,7 +1024,9 @@ header li.active span {
 /* ----work---- */
 /* ------------------------------------------------------------------------ */
 
-
+.work-portfolio-home, .work-portfolio-cat{
+    height: 100%;
+}
 
 
 
@@ -1087,14 +1097,6 @@ header li.active span {
 
 .swiper-button-next{
     padding-left: 5px;
-}
-
-
-.work-portfolio-home{
-    display: block;
-}
-.work-portfolio-cat{
-    display: block;
 }
 
 
@@ -1275,7 +1277,7 @@ header li.active span {
     align-items: flex-start;
     gap: 25px;
 
-    height: 40%;
+    height: calc(40% - 30px);
 
     margin-top: 30px;
 }
@@ -1285,17 +1287,22 @@ header li.active span {
 .work-info .card:first-child {
     width: 20%;
     height: 100%;
+        overflow-y: auto;
 }
 
 .work-info .card:nth-child(2) {
     width: 70%;
     height: 100%;
+        
+    min-height: 0;
+
     overflow-y: auto;
 }
 
 .work-info .card:last-child {
     width: 10%;
     height: 100%;
+        overflow-y: auto;
 }
 
 
