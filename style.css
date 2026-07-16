@@ -248,6 +248,12 @@ nav ul {
 /* ----ABOUT---- */
 /* ------------------------------------------------------------------------ */
 
+/* ---------<<<ABOUTの全体>>>--------- */
+#profile {
+    /* 見た目 */
+    display: none;
+}
+
 /* ---------<<<ABOUTの上部>>>--------- */
 .about-grid {
     /* サイズ */
@@ -272,10 +278,7 @@ nav ul {
     background: rgba(255, 255, 255, 0.9);
 }
 
-/* profile */
-
-
-
+/* ----<ABOUTのprofile、経歴、スキルの3つ>---- */
 #profile-my,
 #profile-career,
 #profile-skills {
@@ -286,52 +289,17 @@ nav ul {
     transition: all 2s cubic-bezier(.22, 1, .36, 1);
 }
 
+
+
+/* ----<ABOUTのprofile>---- */
 #profile-my {
-    /* アニメーション */
-    transform: translateX(-2200px);
-}
-
-#profile-career {
-    /* アニメーション */
-    transform: translateX(1200px);
-}
-
-#profile-skills {
-    /* アニメーション */
-    transform: translateY(1200px);
-}
-
-#profile {
-    /* 見た目 */
-    display: none;
-}
-
-#work {
-    /* サイズ */
-    height: 90%;
-
-    /* flex/Grid */
-    display: none;
-
-    /* 配置 */
-    position: relative;
-}
-
-#profile-my.show,
-#profile-career.show,
-#profile-skills.show {
-    /* 見た目 */
-    opacity: 1;
-
-    /* アニメーション */
-    transform: translate(0);
-}
-
-.profile {
-    /* flex/Grid */
+     /* flex/Grid */
     display: flex;
     gap: 40px;
     align-items: center;
+
+    /* アニメーション */
+    transform: translateX(-2200px);
 }
 
 .profile-img {
@@ -347,19 +315,8 @@ nav ul {
     border-radius: 10px;
 }
 
-.sub-title {
-    /* flex/Grid */
-    display: block;
-
-    /* 文字 */
-    font-size: 14px;
-    letter-spacing: .15em;
-
-    /* 余白 */
-    margin-bottom: 20px;
-}
-
-.profile h2 {
+/* 名前 */
+#profile-my h2 {
     /* 文字 */
     font-size: 48px;
 
@@ -367,6 +324,16 @@ nav ul {
     margin-bottom: 10px;
 }
 
+/* 希望職種 */
+#job {
+    /* 見た目 */
+    font-size: 24px;
+
+    /* 余白 */
+    margin-bottom: 0px;
+}
+
+/* 名前と志望職種 */
 .profile-text-title {
     /* flex/Grid */
     display: flex;
@@ -378,14 +345,7 @@ nav ul {
     margin-bottom: 20px;
 }
 
-#job {
-    /* 見た目 */
-    font-size: 24px;
-
-    /* 余白 */
-    margin-bottom: 0px;
-}
-
+/* 細かい文章 */
 .profile-text p {
     /* 余白 */
     margin-bottom: 20px;
@@ -394,6 +354,7 @@ nav ul {
     line-height: 1.5;
 }
 
+/* 強調文章 */
 #profile-span {
     /* 文字 */
     font-size: 18px;
@@ -408,11 +369,16 @@ nav ul {
     position: relative;
 }
 
+/* 強調文章の下線 */
 #profile-span span {
+    /* 見た目 */
     background-color: #dbdbdb;
+
+    /* サイズ */
     width: 0%;
     height: 40%;
 
+    /* 配置 */
     position: absolute;
     left: 0;
     bottom: -8px;
@@ -422,7 +388,43 @@ nav ul {
 
 
 
-/* timeline */
+/* ----<ABOUTの経歴>---- */
+#profile-career {
+    /* アニメーション */
+    transform: translateX(1200px);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ----<ABOUTのスキル>---- */
+#profile-skills {
+    /* アニメーション */
+    transform: translateY(1200px);
+}
+
+#profile-my.show,
+#profile-career.show,
+#profile-skills.show {
+    /* 見た目 */
+    opacity: 1;
+
+    /* アニメーション */
+    transform: translate(0);
+}
 
 
 .timeline {
@@ -1049,6 +1051,17 @@ header li.active span {
 /* ------------------------------------------------------------------------ */
 /* ----work---- */
 /* ------------------------------------------------------------------------ */
+
+#work {
+    /* サイズ */
+    height: 90%;
+
+    /* flex/Grid */
+    display: none;
+
+    /* 配置 */
+    position: relative;
+}
 
 .work-portfolio-home,
 .work-portfolio-cat {
