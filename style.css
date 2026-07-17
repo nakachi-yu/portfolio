@@ -1056,10 +1056,9 @@ header a.show {
 }
 
 #work-concept h1 {
-    font-size: 48px;
-    margin-bottom: 40px;
+    font-size: 32px;
+    margin-bottom: 30px;
 }
-
 
 #work-concept h2 {
     font-size: 18px;
@@ -1070,19 +1069,6 @@ header a.show {
 #work-concept p {
     line-height: 2;
     margin-bottom: 30px;
-}
-
-
-/* ===========================
-   使用技術
-=========================== */
-#work-technology img {
-    width: 46px;
-}
-
-#work-technology ul {
-    display: flex;
-    flex-wrap: wrap;
 }
 
 
@@ -1176,28 +1162,37 @@ header a.show {
 /* ===========================
    工夫した点
 =========================== */
+
+/* ----猫専門ペットシッターの大文字---- */
 #work-ingenuity span {
+    /* 文字 */
     font-weight: 700;
     color: #222;
     font-size: 16px;
+
+    /* 余白 */
     margin-bottom: 5px;
 }
 
 /* ----チェック矢印---- */
 #work-ingenuity li {
+    /* 配置 */
     position: relative;
     padding-left: 25px;
+
+    /* 文字 */
     line-height: 1.8;
 }
 
 #work-ingenuity li::before {
+    /* 配置 */
     content: "✓";
     position: absolute;
     left: 0;
+
+    /* 文字 */
     color: #8f8f68;
 }
-
-
 
 
 /* ===========================
@@ -1277,6 +1272,7 @@ PC版
     /* サイズ */
     width: 80%;
 
+    /* 配置 */
     position: relative;
 }
 
@@ -1307,6 +1303,7 @@ PC版
     /* サイズ */
     width: 20%;
 
+    /* 配置 */
     position: relative;
 }
 
@@ -1361,48 +1358,74 @@ PC版
 
 
 .work-info {
+    /* flex/Grid */
     display: flex;
     justify-content: space-around;
     align-items: flex-start;
     gap: 25px;
 
+    /* サイズ */
     height: calc(40% - 30px);
 
+    /* 余白 */
     margin-top: 30px;
 }
 
 
+/* ===========================
+   概要 
+=========================== */
 .work-info .card:first-child {
+    /* サイズ */
     width: 20%;
     height: 100%;
+
     overflow-y: auto;
 }
 
+/* ===========================
+   工夫した点 
+=========================== */
 .work-info .card:nth-child(2) {
+    /* サイズ */
     width: 70%;
     height: 100%;
 
-    min-height: 0;
-
     overflow-y: auto;
 }
 
+
+/* ===========================
+   使用技術
+=========================== */
 .work-info .card:last-child {
+    /* サイズ */
     width: 10%;
     height: 100%;
+
     overflow-y: auto;
 }
 
+#work-technology img {
+    width: 46px;
+}
 
+#work-technology ul {
+    display: flex;
+    flex-wrap: wrap;
+}
 
+/* ===========================
+    about(profile、経歴、スキル)
+    work(コンセプト、概要、工夫点、使用技術)
+=========================== */
 .card {
+    /* 見た目 */
     background: #fff;
     border: 1px solid #ececec;
     border-radius: 12px;
-
-    padding: 35px;
+    padding: 25px;
 }
-
 
 .card h3 {
     margin-bottom: 30px;
@@ -1417,22 +1440,21 @@ PC版
 }
 
 .card span {
+    /* flex/Grid */
     display: block;
+
+    /* 文字 */
     font-size: 14px;
     color: #777;
+
+    /* 余白 */
     margin-bottom: 5px;
 }
 
 
-
-.skill-card ul {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-}
-
 /* ===========================
    work(コンセプト、概要、工夫点、使用技術)
+   アニメーション
 =========================== */
 #work-concept,
 #work-project,
@@ -1448,26 +1470,14 @@ PC版
 
 #work-project {
     transform: translateX(-1200px);
-
 }
 
 #work-ingenuity {
-
     transform: translateY(1200px);
 }
 
 #work-technology {
-
     transform: translateX(1200px);
-}
-
-
-.work-portfolio-cat #work-concept,
-.work-portfolio-cat #work-project,
-.work-portfolio-cat #work-ingenuity,
-.work-portfolio-cat #work-technology {
-    opacity: 1;
-    transform: translate(0);
 }
 
 #work-concept.show,
@@ -1478,15 +1488,14 @@ PC版
     transform: translate(0);
 }
 
-
-
-
-
-
-
-
-
-
+/* 猫専門ペットシッター */
+.work-portfolio-cat #work-concept,
+.work-portfolio-cat #work-project,
+.work-portfolio-cat #work-ingenuity,
+.work-portfolio-cat #work-technology {
+    opacity: 1;
+    transform: translate(0);
+}
 
 
 
@@ -1525,17 +1534,4 @@ PC版
         grid-template-columns: 1fr;
     }
 
-}
-
-
-.work-text h1 {
-    font-size: 34px;
-}
-
-.work-info {
-    grid-template-columns: 1fr;
-}
-
-.card {
-    padding: 25px;
 }
