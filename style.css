@@ -217,27 +217,122 @@ header {
 
 
     /* 余白 */
-    padding: 70px 35px;
+    padding: clamp(10px, 2vw, 50px);
 
     /* flex/Grid */
     display: flex;
+    justify-content: center;
+    align-items: center;
     flex-direction: column;
-    justify-content: space-between;
+    
 
     /* 配置 */
     position: fixed;
-    z-index: 2;
     top: 0;
     left: 0;
+    z-index: 2;
+}
+
+header nav {
+    /* flex/Grid */
+    flex: 1;
+    display: flex;
 }
 
 
-nav ul {
+header ul {
+    /* 見た目 */
+    list-style-type: none;
+
     /* flex/Grid */
     display: flex;
     flex-direction: column;
-    gap: 30px;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 220px;
+
 }
+
+header li {
+    /* flex/Grid */
+    display: flex;
+    flex-direction: column;
+
+    /* 配置 */
+    position: relative;
+    overflow: visible;
+}
+
+
+header li span {
+    /* 余白 */
+    margin-top: -8px;
+
+    /* 見た目 */
+    background: #fff;
+    transition: .3s;
+
+    /* サイズ */
+    width: 100%;
+    height: 0%;
+
+    /* 配置 */
+     position: absolute;
+    z-index: 2;
+    left: 0;
+    bottom: 0%;
+}
+
+header li span.show {
+    /* アニメーション */
+    bottom: 0;
+    height: 100%;
+    transition: .9s ease;
+}
+
+header li span.hide {
+    /* アニメーション */
+    height: 40%;
+    bottom: -30%;
+    transition: .5s ease;
+}
+
+header li.active span {
+    /* サイズ */
+    height: 3px;
+}
+
+header li:hover span {
+    /* サイズ */
+    height: 3px;
+
+    /* アニメーション */
+    bottom: 0;
+    transition: .3s;
+}
+
+
+header a {
+    /* 文字 */
+    font-size: clamp(16px, 4vw, 64px);
+    text-decoration: none;
+    color: #fff;
+    text-decoration: none;
+
+    /* 配置 */
+    position: relative;
+    z-index: 1;
+
+    /* アニメーション */
+    opacity: 0;
+}
+
+header a.show {
+    /* アニメーション */
+    opacity: 1;
+    transition: .3s;
+}
+
 
 .active {
     /* 文字 */
@@ -451,13 +546,15 @@ nav ul {
 
 /* ---丸--- */
 .timeline li {
-
+    /* 配置 */
     position: relative;
+    
+    /* 余白 */
     margin-bottom: 50px;
 
+    /* アニメーション */
     opacity: 0;
     transform: translateY(20px);
-
     transition: .5s;
 }
 
@@ -467,18 +564,21 @@ nav ul {
 }
 
 .timeline li::before {
-    content: "";
-    position: absolute;
-
-    left: -57px;
-    top: 5px;
-
+    /* 見た目 */
+    border-radius: 50%;
+    background: #666;
+    
+    /* サイズ */
     width: 18px;
     height: 18px;
 
-    border-radius: 50%;
-    background: #666;
+    /* 配置 */
+    content: "";
+    position: absolute;
+    left: -57px;
+    top: 5px;
 
+    /* アニメーション */
     transform: scale(0);
 }
 
@@ -504,9 +604,14 @@ nav ul {
 
 /* 年月日 */
 .timeline time {
-    display: block;
+    /* 余白 */
     margin-bottom: 8px;
+
+    /* 文字 */
     color: #888;
+
+     /* flex/Grid */
+    display: block;
 }
 
 
@@ -797,26 +902,6 @@ nav ul {
 }
 
 
-
-
-
-
-#work-technology img {
-    width: 46px;
-}
-
-#work-technology ul {
-    display: flex;
-    flex-wrap: wrap;
-}
-
-
-
-
-
-
-
-
 /* ------------------------------------------------------------------------ */
 /* ----外部URLのボタン---- */
 /* ------------------------------------------------------------------------ */
@@ -924,156 +1009,13 @@ nav ul {
 
 /* ----header---- */
 
-header {
-
-
-    padding: clamp(10px, 2vw, 50px);
-
-    height: 100vh;
-
-    position: fixed;
-    top: 0;
-    left: 0;
-
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-header span {
-    width: fit-content;
-    height: 5%;
-    background-color: #eee;
-}
-
-header nav {
-    flex: 1;
-    display: flex;
-}
-
-header ul {
-    list-style-type: none;
-
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 220px;
-
-}
-
-header li {
-    display: flex;
-    flex-direction: column;
-}
-
-header li span {
-    width: 100%;
-    height: 20px;
-
-    margin-top: -8px;
-
-    background: #fff;
-    transition: .3s;
-
-}
-
-header li:hover span {
-    height: 3px;
-}
-
-header li.active span {
-    height: 3px;
-}
-
-header a {
-    color: #fff;
-    font-size: clamp(16px, 4vw, 64px);
-
-    text-decoration: none;
-}
-
-.header-anime {
-    overflow: hidden;
-}
-
-.header-anime.show {
-    display: flex;
-}
 
 
 
-/* ----scroll---- */
-
-header li {
-    position: relative;
-    overflow: visible;
-
-    display: flex;
-    flex-direction: column;
-}
 
 
 
-header a {
-    color: #fff;
-    text-decoration: none;
 
-    position: relative;
-    z-index: 1;
-
-    opacity: 0;
-}
-
-header li span {
-    position: absolute;
-
-    left: 0;
-    bottom: 0%;
-
-    width: 100%;
-    height: 0%;
-
-    background: #fff;
-
-    z-index: 2;
-}
-
-
-header li span.show {
-    bottom: 0;
-    height: 100%;
-    transition: .9s ease;
-}
-
-
-header li span.hide {
-    height: 40%;
-    bottom: -30%;
-
-    transition: .5s ease;
-}
-
-
-header a.show {
-    opacity: 1;
-
-    transition: .3s;
-}
-
-
-header li:hover span {
-    height: 3px;
-    bottom: 0;
-    transition: .3s;
-}
-
-header li.active span {
-    height: 3px;
-}
-
-/* ----profile---- */
 
 
 /* ------------------------------------------------------------------------ */
@@ -1096,7 +1038,14 @@ header li.active span {
     height: 100%;
 }
 
+#work-technology img {
+    width: 46px;
+}
 
+#work-technology ul {
+    display: flex;
+    flex-wrap: wrap;
+}
 
 .swiper {
     width: 100%;
