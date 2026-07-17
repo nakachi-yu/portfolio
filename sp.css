@@ -38,7 +38,7 @@
 
     }
 
-    section{
+    section {
         margin-top: 30px;
 
     }
@@ -81,18 +81,22 @@
         flex-direction: row;
     }
 
-    header small{
+    header small {
         display: none;
     }
 
     /* ------------------------------------------------------------------------ */
     /* ----ABOUT---- */
     /* ------------------------------------------------------------------------ */
+
+    /* profile　と　経歴　の余白 */
     .about-grid {
         display: flex;
         flex-direction: column;
+        gap: 30px;
     }
 
+    /* profileの文章を縦 */
     .profile {
         flex-direction: column;
     }
@@ -105,13 +109,34 @@
         font-size: 36px;
     }
 
-    .skill-grid {
-        grid-template-columns: 1fr;
+    .profile-text-title {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 0;
     }
 
+    #profile-skills {
+        height: 600px;
+        
+    }
+
+    .tab-content ul{
+        height: auto;
+    }
+
+    #Learning .skill-list{
+        height: 100%;
+        overflow-y: auto;
+    }
     /* ------------------------------------------------------------------------ */
     /* ----外部URLのボタン---- */
     /* ------------------------------------------------------------------------ */
+
+    .profile-url {
+        margin: auto;
+    }
 
     /* ------------------------------------------------------------------------ */
     /* ----work---- */
@@ -120,7 +145,7 @@
     /* ------------------------------------------------------------------------ */
     /* ----footer---- */
     /* ------------------------------------------------------------------------ */
-    footer{
+    footer {
         background-color: #222;
 
         text-align: center;
