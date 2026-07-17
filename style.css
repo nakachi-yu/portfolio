@@ -1036,7 +1036,30 @@ header a.show {
     height: 100%;
 }
 
-/* 使用技術 */
+/* ===========================
+   コンセプト
+=========================== */
+#work-concept h1 {
+    font-size: 48px;
+    margin-bottom: 40px;
+}
+
+
+#work-concept h2 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+#work-concept p {
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+
+/* ===========================
+   使用技術
+=========================== */
 #work-technology img {
     width: 46px;
 }
@@ -1046,17 +1069,18 @@ header a.show {
     flex-wrap: wrap;
 }
 
-/* swiper */
-.swiper {
-    width: 100%;
-    height: 100%;
-}
-
 
 /* ===========================
    SVG矢印の色・大きさ・太さ
 =========================== */
 
+/* swiperの全体*/
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+
+/* SVG矢印 */
 .swiper-button-next svg,
 .swiper-button-prev svg {
 
@@ -1133,101 +1157,83 @@ header a.show {
 
 
 
-
-#work-concept,
-#work-project,
-#work-ingenuity,
-#work-technology {
-    opacity: 0;
-    transition: all 2s cubic-bezier(.22, 1, .36, 1);
-}
-
-#work-concept {
-    transform: translateY(-2200px);
-}
-
-#work-project {
-    transform: translateX(-1200px);
-
-}
-
-#work-ingenuity {
-
-    transform: translateY(1200px);
-}
-
-#work-technology {
-
-    transform: translateX(1200px);
-}
-
-
-.work-portfolio-cat #work-concept,
-.work-portfolio-cat #work-project,
-.work-portfolio-cat #work-ingenuity,
-.work-portfolio-cat #work-technology {
-    opacity: 1;
-    transform: translate(0);
-}
-
-#work-concept.show,
-#work-project.show,
-#work-ingenuity.show,
-#work-technology.show {
-    opacity: 1;
-    transform: translate(0);
-}
-
-
-
-.check-list li span {
+/* ===========================
+   工夫した点
+=========================== */
+#work-ingenuity span {
     font-weight: 700;
     color: #222;
     font-size: 16px;
     margin-bottom: 5px;
 }
 
+/* ----チェック矢印---- */
+#work-ingenuity li {
+    position: relative;
+    padding-left: 25px;
+    line-height: 1.8;
+}
 
+#work-ingenuity li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #8f8f68;
+}
+
+
+
+
+/* ===========================
+   猫専門ペットシッターのピンクボタン
+=========================== */
+/* ボタンの全体 */
 .work-moc ul {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-
-
+     /* flex/Grid */
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
     gap: 20px;
 
-    /* width: 1500px; */
 }
 
+/* ボタンクリック時のボタン表示の切り替え */
 .work-moc ul li button {
-    width: 130px;
-    height: 40px;
-
-    margin-top: 10px;
-
-    color: #222;
-    font-weight: 600;
-    font-size: 16px;
+    /* 見た目 */
     background-color: rgb(238, 152, 178);
     border-radius: 10px;
     overflow: hidden;
-
     border: none;
     box-shadow: 0px 5px 5px 0px rgba(0, 0, 0, 0.35);
+
+     /* 文字 */
+    color: #222;
+    font-weight: 600;
+    font-size: 16px;
+    
+    /* サイズ */
+    width: 130px;
+    height: 40px;
+
+    /* 余白 */
+    margin-top: 10px;
 }
 
 .work-moc ul li button.active {
+     /* 見た目 */
     background-color: rgb(146, 98, 112);
-    color: #fff;
     box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 0.35);
+
+    /* 文字 */
+    color: #fff;
+
+    /* アニメーション */
     transform: translateY(5px);
     transition: all 0.2s;
 }
 
-
+/* ボタンクリック時のSVG表示の切り替え */
 .pc-screen>img,
 .sp-screen>img {
     display: none;
@@ -1239,6 +1245,100 @@ header a.show {
 }
 
 
+/* =========================
+猫専門ペットシッター（PC版、スマホ版）
+========================= */
+
+.work-mockup {
+    display: flex;
+    align-items: center;
+}
+
+/* =========================
+PC版
+========================= */
+.pc-mockup {
+    /* サイズ */
+    width: 80%;
+
+    position: relative;
+}
+
+.mockup-img {
+    /* サイズ */
+    width: 100%;
+    display: block;
+}
+
+.pc-screen {
+    /* 配置 */
+    position: absolute;
+    top: 3%;
+    left: 12%;
+    z-index: -1;
+
+    /* サイズ */
+    width: 79%;
+    height: 80%;
+
+    overflow: hidden;
+}
+
+/* =========================
+スマホ版
+========================= */
+.sp-mockup {
+    /* サイズ */
+    width: 20%;
+
+    position: relative;
+}
+
+.sp-screen {
+    /* 配置 */
+    position: absolute;
+    top: 2%;
+    left: 6%;
+    z-index: -1;
+
+    /* サイズ */
+    width: 90%;
+    height: 96%;
+
+    overflow: hidden;
+}
+
+/* =========================
+スクリーン画像
+========================= */
+.scroll-img {
+    /* サイズ */
+    width: 100%;
+    display: block;
+
+    /* アニメーション */
+    animation: scrollDemo 15s ease-in-out infinite;
+}
+
+@keyframes scrollDemo {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    45% {
+        transform: translateY(calc(-100% + 350px));
+    }
+
+    55% {
+        transform: translateY(calc(-100% + 350px));
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+
+}
 
 
 
@@ -1270,30 +1370,8 @@ header a.show {
     height: 60%;
 }
 
-
-
-
-
-.work-text h1 {
-    font-size: 48px;
-    margin-bottom: 40px;
-}
-
-
-.work-text h2 {
-    font-size: 18px;
-    margin-bottom: 20px;
-    color: #555;
-}
-
-.work-text p {
-    line-height: 2;
-    margin-bottom: 30px;
-}
-
-
-
 /* ====================下部 */
+
 
 .work-info {
     display: flex;
@@ -1305,7 +1383,6 @@ header a.show {
 
     margin-top: 30px;
 }
-
 
 
 .work-info .card:first-child {
@@ -1359,18 +1436,7 @@ header a.show {
     margin-bottom: 5px;
 }
 
-.check-list li {
-    position: relative;
-    padding-left: 25px;
-    line-height: 1.8;
-}
 
-.check-list li::before {
-    content: "✓";
-    position: absolute;
-    left: 0;
-    color: #8f8f68;
-}
 
 .skill-card ul {
     display: flex;
@@ -1378,101 +1444,58 @@ header a.show {
     gap: 20px;
 }
 
-
-
-
-
-
-
-
-.work-mockup {
-    display: flex;
-    align-items: center;
+/* ===========================
+   work(コンセプト、概要、工夫点、使用技術)
+=========================== */
+#work-concept,
+#work-project,
+#work-ingenuity,
+#work-technology {
+    opacity: 0;
+    transition: all 2s cubic-bezier(.22, 1, .36, 1);
 }
 
-/* =========================
-PC
-========================= */
-
-.pc-mockup {
-    position: relative;
-    width: 80%;
+#work-concept {
+    transform: translateY(-2200px);
 }
 
-.mockup-img {
-    width: 100%;
-    display: block;
+#work-project {
+    transform: translateX(-1200px);
+
 }
 
-.pc-screen {
-    position: absolute;
+#work-ingenuity {
 
-    top: 3%;
-    left: 12%;
-
-    width: 79%;
-    height: 80%;
-
-    overflow: hidden;
-
-    z-index: -1;
+    transform: translateY(1200px);
 }
 
-/* =========================
-スマホ
-========================= */
+#work-technology {
 
-.sp-mockup {
-    position: relative;
-    width: 20%;
+    transform: translateX(1200px);
 }
 
-.sp-screen {
-    position: absolute;
 
-    top: 2%;
-    left: 6%;
-
-    width: 90%;
-    height: 96%;
-
-    overflow: hidden;
-
-    z-index: -1;
+.work-portfolio-cat #work-concept,
+.work-portfolio-cat #work-project,
+.work-portfolio-cat #work-ingenuity,
+.work-portfolio-cat #work-technology {
+    opacity: 1;
+    transform: translate(0);
 }
 
-/* =========================
-スクリーン画像
-========================= */
-
-.scroll-img {
-    width: 100%;
-    display: block;
-
-    animation: scrollDemo 15s ease-in-out infinite;
+#work-concept.show,
+#work-project.show,
+#work-ingenuity.show,
+#work-technology.show {
+    opacity: 1;
+    transform: translate(0);
 }
 
 
 
-@keyframes scrollDemo {
 
-    0% {
-        transform: translateY(0);
-    }
 
-    45% {
-        transform: translateY(calc(-100% + 350px));
-    }
 
-    55% {
-        transform: translateY(calc(-100% + 350px));
-    }
-
-    100% {
-        transform: translateY(0);
-    }
-
-}
 
 
 
