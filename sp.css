@@ -17,10 +17,38 @@
         box-sizing: border-box;
     }
 
-      main {
-        margin-left: 0;
-        padding: 20px;
+    body {
+        /* スクロールバー */
+        overflow-x: auto;
+        overflow-y: auto;
     }
+
+    :root {
+        /* サイズ */
+        --sidebar-height: 15%;
+    }
+
+    main {
+        height: 100%;
+        padding: 20px;
+
+        margin-top: calc(var(--sidebar-height) + 30px);
+        margin-left: 0;
+
+
+    }
+
+    section{
+        margin-top: 30px;
+
+    }
+
+    .card {
+        width: 100%;
+        height: 100%;
+    }
+
+
 
     /* ------------------------------------------------------------------------ */
     /* ----loading---- */
@@ -32,16 +60,37 @@
     /* ----HEADER---- */
     /* ------------------------------------------------------------------------ */
     header {
-        display: none;
+        /* サイズ */
+        height: var(--sidebar-height);
+        width: 100vw;
+
+        /* 余白 */
+        padding: clamp(10px, 2vw, 50px);
     }
 
-  
+    header nav {
+        /* flex/Grid */
+        align-items: center;
+    }
+
+    header ul {
+        /* 余白 */
+        gap: clamp(30px, 20vw, 60px);
+
+        /* flex/Grid */
+        flex-direction: row;
+    }
+
+    header small{
+        display: none;
+    }
 
     /* ------------------------------------------------------------------------ */
     /* ----ABOUT---- */
     /* ------------------------------------------------------------------------ */
     .about-grid {
-        grid-template-columns: 1fr;
+        display: flex;
+        flex-direction: column;
     }
 
     .profile {
@@ -49,7 +98,7 @@
     }
 
     .profile-img {
-        width: 100%;
+        width: 80%;
     }
 
     .profile h2 {
@@ -68,5 +117,17 @@
     /* ----work---- */
     /* ------------------------------------------------------------------------ */
 
+    /* ------------------------------------------------------------------------ */
+    /* ----footer---- */
+    /* ------------------------------------------------------------------------ */
+    footer{
+        background-color: #222;
 
+        text-align: center;
+
+        width: 100%;
+        height: 10%;
+
+        display: block;
+    }
 }

@@ -41,10 +41,8 @@ main {
     /* サイズ */
     height: 100vh;
 
-    /* ヘッダーとかぶらないようにする設定 */
-    margin-left: var(--sidebar-width);
-
     /* 余白 */
+    /* ヘッダーとかぶらないようにする設定 */
     margin-left: var(--sidebar-width);
     padding: 60px;
 
@@ -1045,7 +1043,7 @@ header a.show {
     /* flex/Grid */
     display: grid;
     grid-template-columns: 35% 65%;
-    
+
     /* 見た目 */
     background: #fff;
     border-radius: 12px;
@@ -1495,4 +1493,11 @@ PC版レイアウト
 .work-portfolio-cat #work-technology {
     opacity: 1;
     transform: translate(0);
+}
+
+/* ------------------------------------------------------------------------ */
+/* ----footer---- */
+/* ------------------------------------------------------------------------ */
+footer {
+    display: none;
 }
