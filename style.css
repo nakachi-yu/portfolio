@@ -905,23 +905,35 @@ header a.show {
 /* ------------------------------------------------------------------------ */
 /* ----外部URLのボタン---- */
 /* ------------------------------------------------------------------------ */
+
+/* ---全てのボタンの共通--- */
 .work-home-url,
-.profile-url {
-    display: flex;
-    align-items: center;
-    gap: 10px;
+.profile-url,.work-cat-url {
+    /* 見た目 */
     border-radius: 10px;
     padding-inline: 20px;
     padding-block: 10px;
     box-shadow: 0px 5px 15px 0px rgba(0, 0, 0, 0.35);
 
+    /* 文字 */
+    white-space: nowrap;
+
+    /* サイズ */
     width: fit-content;
+
+     /* flex/Grid */
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
 
 
 /* ---家事代行サービスのボタン--- */
 .work-home-url {
+    /* 見た目 */
     background-image: linear-gradient(0deg, rgb(0, 108, 202), rgb(85, 247, 255));
+
+    /* 文字 */
     white-space: nowrap;
     color: #fff;
 }
@@ -930,7 +942,6 @@ header a.show {
     width: 25px;
     height: 25px;
 }
-
 
 
 /* ---Githubのボタン--- */
@@ -945,22 +956,18 @@ header a.show {
 }
 
 
-
 /* ---猫専門ペットシッターのボタン--- */
 .work-cat-url {
+    /* 見た目 */
     background-color: rgba(243, 170, 196, 1);
-    white-space: nowrap;
+
+    /* 文字 */
     color: #3f3f3f;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    border-radius: 10px;
-    padding-inline: 20px;
-    padding-block: 10px;
+    
     box-shadow: inset 0px 0px 20px 0px rgba(0, 0, 0, 0.3);
-    width: fit-content;
+
+    /* flex/Grid */
+    justify-content: center;
 }
 
 .work-cat-url img {
@@ -969,53 +976,44 @@ header a.show {
 }
 
 .work-cat-url span {
+    /* 見た目 */
     background-color: #fff;
     color: rgba(220, 169, 207, 1);
     padding-inline: 10px;
     padding-block: 5px;
     border-radius: 10px;
+
+    /* 余白 */
     margin-left: 5px;
 
+    /* 文字 */
     font-weight: 500;
 }
+
 
 /* ---ホバー--- */
 .work-home-url:hover,
 .work-moc ul li button:hover,
 .profile-url:hover {
+    /* 見た目 */
     box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 0.35);
 
+    /* アニメーション */
     transform: translateY(5px);
     transition: all 0.2s;
 }
 
 
 .work-moc ul li button:hover {
+    /* 見た目 */
     background-color: rgb(146, 98, 112);
+
+    /* 文字 */
     color: #fff;
+
+    /* アニメーション */
     transition: all 0.2s;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-/* ----header---- */
-
-
-
-
-
-
-
-
 
 
 /* ------------------------------------------------------------------------ */
