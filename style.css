@@ -1257,7 +1257,7 @@ header a.show {
 
 
 /* =========================
-猫専門ペットシッター（PC版、スマホ版）
+猫専門ペットシッター（PC版レイアウト、スマホ版レイアウト）
 ========================= */
 
 .work-mockup {
@@ -1266,7 +1266,7 @@ header a.show {
 }
 
 /* =========================
-PC版
+PC版レイアウト
 ========================= */
 .pc-mockup {
     /* サイズ */
@@ -1297,7 +1297,7 @@ PC版
 }
 
 /* =========================
-スマホ版
+スマホ版レイアウト
 ========================= */
 .sp-mockup {
     /* サイズ */
@@ -1495,43 +1495,4 @@ PC版
 .work-portfolio-cat #work-technology {
     opacity: 1;
     transform: translate(0);
-}
-
-
-
-/* ==================== */
-/* スマホ */
-/* ==================== */
-
-@media screen and (max-width:767px) {
-
-    header {
-        display: none;
-    }
-
-    main {
-        margin-left: 0;
-        padding: 20px;
-    }
-
-    .about-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .profile {
-        flex-direction: column;
-    }
-
-    .profile-img {
-        width: 100%;
-    }
-
-    .profile h2 {
-        font-size: 36px;
-    }
-
-    .skill-grid {
-        grid-template-columns: 1fr;
-    }
-
 }
