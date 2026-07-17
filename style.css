@@ -402,29 +402,6 @@ nav ul {
 }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* ----<ABOUTのスキル>---- */
-#profile-skills {
-    /* アニメーション */
-    transform: translateY(1200px);
-}
-
-
-
 /* 経歴 */
 .timeline h3 {
     /* 余白 */
@@ -474,7 +451,7 @@ nav ul {
 
 /* ---丸--- */
 .timeline li {
-    
+
     position: relative;
     margin-bottom: 50px;
 
@@ -533,151 +510,211 @@ nav ul {
 }
 
 
-/* skills */
 
 
-.tab-btn.active {
-    display: block;
+/* ----<ABOUTのスキル>---- */
+/* スキル全体 */
+#profile-skills {
+    /* アニメーション */
+    transform: translateY(1200px);
 }
 
-
-.section-title {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 30px;
-}
-
-.skill-grid {
-    width: 100%;
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-}
-
-.skill-item {
-    text-align: center;
-    padding: 40px 20px;
-    border: 1px solid #eee;
-}
-
-.skill-item h3 {
-    margin-bottom: 15px;
-}
-
-
-
+/* ボタンひとまとめ */
 .tab-bg {
-    position: absolute;
-    top: 0;
-    left: 0;
+    /* 見た目 */
+    background: #2f343d;
+
+    /* サイズ */
     width: calc(100%/4);
     height: 100%;
 
-    background: #2f343d;
+    /* 配置 */
+    position: absolute;
+    top: 0;
+    left: 0;
 
+    /* アニメーション */
     transition: transform .5s ease;
     z-index: 2;
 }
 
+/* ボタン */
+.tab-btn {
+    /* 見た目 */
+    border: none;
+    background: #f7f7f7;
 
+    /* 文字 */
+    font-size: 16px;
+
+    /* flex/Grid */
+    flex-grow: 1;
+    /* (余白を均等) */
+    flex-shrink: 1;
+    /* (縮んだりしない) */
+    flex-basis: 0;
+    /* (0→文字数関係ない) */
+
+    /* 配置 */
+    position: relative;
+    z-index: 2;
+    padding: 18px;
+
+    /* アニメーション */
+    transition: .3s;
+
+    /* カーソル */
+    cursor: pointer;
+}
+
+.tab-btn.active {
+    /* 見た目 */
+    background: transparent;
+
+    /* 文字 */
+    color: #fff;
+
+    /* flex/Grid */
+    display: block;
+}
+
+/* スキル文字以外の下部部分 */
 .skills {
+    /* 見た目 */
     border: 1px solid #e5e5e5;
     border-radius: 12px;
     overflow: hidden;
 
+    /* サイズ */
     width: 100%;
     height: fit-content;
 
+    /* 余白 */
     margin-top: 30px;
 }
 
+/* スキルのボタンまとめ */
 .skill-tabs {
+    /* 配置 */
     position: relative;
+
+    /* flex/Grid */
     display: flex;
+
+    /* 見た目 */
     border: 1px solid #ddd;
     border-radius: 10px;
+
     overflow: hidden;
 }
 
-.tab-btn {
-    flex: 1;
-    position: relative;
-    z-index: 2;
-    padding: 18px;
-    border: none;
-    background: #f7f7f7;
-    cursor: pointer;
-    font-size: 16px;
-    transition: .3s;
-}
-
-.tab-btn.active {
-    background: transparent;
-    color: #fff;
-
-
-}
-
+/* スキルのボタンクリック時の内容*/
 .tab-content {
+    /* flex/Grid */
     display: none;
-    padding: 30px;
 
+    /* 見た目 */
+    padding: 30px;
 }
 
 .tab-content.active {
+    /* flex/Grid */
     display: block;
 }
 
-.skill-list {
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
+.tab-content ul{
+    /* サイズ */
+        width: 100%;
+    height: 200px;
+
+    /* スクロールバー */
+    overflow-y: auto;
+    overflow-x: hidden
 }
 
-.skill-list li span {
+.tab-content li {
+    /* 文字 */
+    font-weight: 500;
+
+     /* flex/Grid */
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.tab-content span p {
+    /* 文字 */
+    line-height: 1.8;
+    font-weight: 400;
+
+    /* 余白 */
+    margin-bottom: 25px;
+}
+
+
+/* アイコン下の文字 */
+.tab-content li span {
+    /* 文字 */
     color: #222;
-
-    width: 79px;
-
     font-weight: 600;
 
+    /* サイズ */
+    width: 79px;
+
+    /* flex/Grid */
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-
 }
 
-#language .skill-list li:last-child img {
-    width: 69px;
-    margin-left: 10px;
+/* アイコン */
+.tab-content img {
+    width: 49px;
 }
 
-#tool .skill-list li:first-child span {
-    margin-left: 20px;
-}
-
-.jquery {
+.jquery-icon{
+    /* サイズ */
     width: 80px;
 }
 
+/* .css3画像 */
+#css3 {
+    flex-shrink: 0;
+}
+
+/* vscodeと揃えるためにgithubを左に20px移動 */
+#tool .skill-list li:first-child span {
+    /* 余白 */
+    margin-left: 20px;
+}
+
+
+
+
+
+/* ---ABOUTスキルのこれからの学習--- */
 #Learning .skill-list {
+    /* flex/Grid */
     align-items: center;
-}
 
-#Learning .skill-list img {
-    width: 50px;
-}
+    /* サイズ */
+    width: 100%;
+    height: 200px;
 
-#Learning .skill-list p {
-    margin-bottom: 0;
-    text-align: center;
+    /* スクロールバー */
+    overflow-y: auto;
+    overflow-x: hidden;
 }
 
 #Learning .skill-list ul {
+    /* 見た目 */
     border-right: 0px;
 
+    /* サイズ */
+    height: fit-content;
+
+    /* flex/Grid */
     display: flex;
     justify-content: center;
     align-items: flex-start;
@@ -686,134 +723,103 @@ nav ul {
 }
 
 #Learning .skill-list li {
+    /* サイズ */
+    width: 210px;
+
+    /* flex/Grid */
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     gap: 10px;
 
+    /* 配置 */
     position: relative;
-
-    width: 210px;
 }
 
-.skill-list {
-    width: 100%;
-    height: 200px;
-    overflow-y: auto;
-    overflow-x: hidden;
+/* これからの学習の下部文章 */
+#Learning p {
+    /* 文字 */
+    text-align: center;
+    line-height: 1.8;
+
+    /* 余白 */
+    margin-block: 25px;
 }
 
+#Learning .skill-list img {
+    /* サイズ */
+    width: 50px;
+}
+
+
+/* 三角形△の図形 */
 #Learning .skill-list li:not(:last-child)::after {
-    content: "";
+    /* 見た目 */
     border-style: solid;
     border-top: 15px solid transparent;
     border-bottom: 15px solid transparent;
     border-left: 25px solid #555555;
     border-right: 0;
 
+    /* 配置 */
+    content: "";
     position: absolute;
     right: -35px;
     top: 50%;
 
+    /* アニメーション */
     opacity: 0;
     transform: translateX(-10px);
     transition: all 0.5s;
 }
 
 #Learning .skill-list li:not(:last-child).show::after {
+    /* アニメーション */
     opacity: 1;
     transform: translateX(0);
 }
 
 
-.skill-list ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    width: 100%;
-}
-
-
-
-
-
-.skill-list li {
-    font-weight: 500;
-
-    display: flex;
-    align-items: center;
-    gap: 30px;
-}
-
-.skill-list img {
-    width: 49px;
-}
-
-
+/* 番号 */
 #Learning .number {
+    /* 見た目 */
     background-color: #222;
     color: #ffffff;
+    border-radius: 100%;
+
+    /* 文字 */
     font-size: large;
+
+    /* サイズ */
     width: 37px;
     height: 35px;
-    border-radius: 100%;
 }
 
 
 
 
-.skill-list span p {
-    margin-bottom: 25px;
-    line-height: 1.8;
-    font-weight: 400;
-}
-
-
-
-
-
-
-
-
-
-
-/* .css3画像 */
-#css3 {
-    flex-shrink: 0;
-}
 
 
 #work-technology img {
     width: 46px;
 }
 
-
-
 #work-technology ul {
     display: flex;
     flex-wrap: wrap;
-
 }
 
 
 
 
-.work-home-url img {
-    width: 25px;
-    height: 25px;
-}
 
-.work-cat-url img {
-    width: 35px;
-    height: 35px;
-}
 
-.profile-url img {
-    width: 20px;
-    height: 20px;
-}
 
+
+/* ------------------------------------------------------------------------ */
+/* ----外部URLのボタン---- */
+/* ------------------------------------------------------------------------ */
 .work-home-url,
 .profile-url {
     display: flex;
@@ -827,7 +833,40 @@ nav ul {
     width: fit-content;
 }
 
+
+/* ---家事代行サービスのボタン--- */
+.work-home-url {
+    background-image: linear-gradient(0deg, rgb(0, 108, 202), rgb(85, 247, 255));
+    white-space: nowrap;
+    color: #fff;
+}
+
+.work-home-url img {
+    width: 25px;
+    height: 25px;
+}
+
+
+
+/* ---Githubのボタン--- */
+.profile-url {
+    background-color: rgb(36, 36, 36);
+    color: #fff;
+}
+
+.profile-url img {
+    width: 20px;
+    height: 20px;
+}
+
+
+
+/* ---猫専門ペットシッターのボタン--- */
 .work-cat-url {
+    background-color: rgba(243, 170, 196, 1);
+    white-space: nowrap;
+    color: #3f3f3f;
+
     display: flex;
     align-items: center;
     justify-content: center;
@@ -837,6 +876,11 @@ nav ul {
     padding-block: 10px;
     box-shadow: inset 0px 0px 20px 0px rgba(0, 0, 0, 0.3);
     width: fit-content;
+}
+
+.work-cat-url img {
+    width: 35px;
+    height: 35px;
 }
 
 .work-cat-url span {
@@ -850,7 +894,7 @@ nav ul {
     font-weight: 500;
 }
 
-
+/* ---ホバー--- */
 .work-home-url:hover,
 .work-moc ul li button:hover,
 .profile-url:hover {
@@ -860,38 +904,20 @@ nav ul {
     transition: all 0.2s;
 }
 
+
 .work-moc ul li button:hover {
     background-color: rgb(146, 98, 112);
     color: #fff;
     transition: all 0.2s;
-
 }
 
-.work-home-url {
-    background-image: linear-gradient(0deg, rgb(0, 108, 202), rgb(85, 247, 255));
-    white-space: nowrap;
-    color: #fff;
-}
 
-.work-cat-url {
-    background-color: rgba(243, 170, 196, 1);
-    white-space: nowrap;
-    color: #3f3f3f;
-}
 
-.profile-url {
-    background-color: rgb(36, 36, 36);
-    color: #fff;
-}
 
-.skill-detail {
-    padding-left: 30px;
-}
 
-.skill-detail p {
-    margin-bottom: 25px;
-    line-height: 1.8;
-}
+
+
+
 
 
 
@@ -1494,34 +1520,6 @@ PC
     }
 
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 

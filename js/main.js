@@ -79,7 +79,7 @@ $(document).ready(function () {
             // --------------------
 
              $('#work').css('display', 'none');
-             
+
             // TOP,ABOUT,WORK
             setTimeout(function () {
 
@@ -115,7 +115,7 @@ $(document).ready(function () {
 
 
     // =============================================================
-    // ヘッダーの項目クリックアニメーション
+    // ABOUTのスキル項目クリックアニメーション
     // =============================================================
 
     $('.tab-btn').on('mouseenter click', function () {
