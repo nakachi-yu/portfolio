@@ -690,7 +690,7 @@ header a.show {
 
     /* サイズ */
     width: 100%;
-    height: fit-content;
+    /* height: fit-content; */
 
     /* 余白 */
     margin-top: 30px;
@@ -735,6 +735,35 @@ header a.show {
     overflow-x: hidden
 }
 
+.tab-content ul .skill-list {
+    /* flex/Grid */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+
+    /* スクロールバー */
+    overflow-y: hidden;
+}
+
+/* チェックマーク */
+.tab-content ul .skill-list li {
+  position: relative;
+  padding-left: 32px;
+}
+
+
+.tab-content ul .skill-list li::after {
+  content: "✓";
+  position: absolute;
+  left: 3px;
+  top: 0;
+
+  color: #2525258f;
+  font-size: 17px;
+  font-weight: bolder;
+}
+
 .tab-content li {
     /* 文字 */
     font-weight: 500;
@@ -753,6 +782,8 @@ header a.show {
     /* 余白 */
     margin-bottom: 25px;
 }
+
+
 
 
 /* アイコン下の文字 */

@@ -19,7 +19,6 @@
 
     body {
         /* スクロールバー */
-        overflow-x: auto;
         overflow-y: auto;
     }
 
@@ -29,9 +28,11 @@
     }
 
     main {
-        height: 100%;
+        /* サイズ */
+        height: 110%;
         padding: 20px;
 
+        /* 余白 */
         margin-top: calc(var(--sidebar-height) + 30px);
         margin-left: 0;
 
@@ -44,6 +45,7 @@
     }
 
     .card {
+        /* サイズ */
         width: 100%;
         height: 100%;
     }
@@ -89,8 +91,12 @@
     /* ----ABOUT---- */
     /* ------------------------------------------------------------------------ */
 
+    /* ===========================
+    profile
+    =========================== */
     /* profile　と　経歴　の余白 */
     .about-grid {
+        /* flex/Grid */
         display: flex;
         flex-direction: column;
         gap: 30px;
@@ -109,7 +115,9 @@
         font-size: 36px;
     }
 
+    /* 名前　と　志望 */
     .profile-text-title {
+        /* flex/Grid */
         display: flex;
         flex-direction: column;
         justify-content: center;
@@ -117,41 +125,250 @@
         gap: 0;
     }
 
+    /* ===========================
+    スキル
+    =========================== */
+
+    /* スキル全体*/
     #profile-skills {
-        height: 600px;
-        
+        height: 700px;
     }
 
-    .tab-content ul{
-        height: auto;
+    /* タブ　と　スクロール内容 */
+    .skills {
+        height: 90%;
     }
 
-    #Learning .skill-list{
+    /* タブ*/
+    #profile-skills .skill-tabs {
+        height: 15%;
+    }
+
+    /* 内容 */
+    #profile-skills .tab-content {
+        height: 85%;
+    }
+
+    /* 一番上のアイコンに余白 */
+    .tab-content ul:first-child li:first-child {
+        margin-top: 30px;
+    }
+
+    /* ulの外枠 */
+    .tab-content {
+        padding: clamp(10px, 2vw, 30px);
+    }
+
+    .tab-content ul {
+        /* flex/Grid */
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+
+        /* サイズ */
         height: 100%;
-        overflow-y: auto;
     }
+
+    /* アイコン　と　箇条書き */
+    .tab-content li {
+        /* 文字 */
+        font-weight: 500;
+
+        /* flex/Grid */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    /* 箇条書き */
+    .tab-content ul .skill-list {
+        /* flex/Grid */
+        justify-content: flex-start;
+
+        /* サイズ */
+        width: fit-content;
+        height: fit-content;
+    }
+
+    /* 箇条書きの各一文 */
+    .tab-content ul .skill-list li {
+        /* flex/Grid */
+        align-items: flex-start;
+
+        /* サイズ */
+        margin-bottom: 0;
+    }
+
+
+    /* -------アイコン------- */
+    /* 全体の画像 */
+    .tab-content img {
+        width: 80px;
+    }
+
+    /* jquery画像 */
+    .jquery-icon {
+        /* サイズ */
+        width: 110px;
+    }
+
+    /* .css3画像 */
+    #css3 {
+        flex-shrink: 0;
+    }
+
+    /* vscodeと揃えるためにgithubを左に20px移動 */
+    #tool .skill-list li:first-child span {
+        /* 余白 */
+        margin-left: 20px;
+    }
+
+    /* これからの学習の画像 */
+    #Learning .skill-list img {
+        width: 80px;
+    }
+
+
+    /* ------これからの学習-------*/
+    #Learning .skill-list {
+        height: 100%;
+    }
+
+    /* 縦並びに変えた */
+    #Learning .skill-list ul {
+        /* flex/Grid */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 80px;
+    }
+
+    /* ------三角形△の図形------  */
+    #Learning .skill-list li:not(:last-child)::after {
+        /* 見た目 */
+        border-right: 15px solid transparent;
+        border-left: 15px solid transparent;
+        border-top: 25px solid #555555;
+
+        /* 配置 */
+        right: 43%;
+        top: 170px;
+
+        /* アニメーション */
+        transform: translateY(-10px);
+    }
+
+    #Learning .skill-list li:not(:last-child).show::after {
+        /* アニメーション */
+        transform: translateY(0);
+    }
+
+
+
     /* ------------------------------------------------------------------------ */
     /* ----外部URLのボタン---- */
     /* ------------------------------------------------------------------------ */
 
-    .profile-url {
+    .work-home-url,
+    .profile-url,
+    .work-cat-url {
         margin: auto;
     }
 
     /* ------------------------------------------------------------------------ */
     /* ----work---- */
     /* ------------------------------------------------------------------------ */
+    .work-portfolio-home {
+        /* flex/Grid */
+        display: flex;
+        flex-direction: column;
+
+        /* 余白 */
+        margin-bottom: 30px;
+    }
+
+
+
+
+    #work-concept {
+        /* flex/Grid */
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .work-info {
+        /* flex/Grid */
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* ===========================
+   概要 
+=========================== */
+    .work-info .card:first-child {
+        /* サイズ */
+        width: 100%;
+    }
+
+    /* ===========================
+   工夫した点 
+=========================== */
+    .work-info .card:nth-child(2) {
+        /* サイズ */
+        width: 100%;
+    }
+
+
+    /* ===========================
+   使用技術
+=========================== */
+    .work-info .card:last-child {
+        /* サイズ */
+        width: 100%;
+    }
+
+    #work-technology ul {
+        /* flex/Grid */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+
+    #work-technology img {
+        width: 60px;
+    }
+
+
+    .swiper-pagination-fraction {
+        /* background-color: #222;
+    border-radius: 100%;
+
+    width: 50px;
+    height: 50px;
+
+    font-size: 16px; */
+
+        display: none;
+    }
+
+
 
     /* ------------------------------------------------------------------------ */
     /* ----footer---- */
     /* ------------------------------------------------------------------------ */
     footer {
         background-color: #222;
+        padding-block: 20px;
 
         text-align: center;
+        color: #fff;
 
         width: 100%;
-        height: 10%;
 
         display: block;
     }
