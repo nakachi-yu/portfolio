@@ -24,7 +24,7 @@
 
     :root {
         /* サイズ */
-        --sidebar-height: 15%;
+        --sidebar-height: 8%;
     }
 
     main {
@@ -129,9 +129,20 @@
     }
 
     .profile-text p {
-    /* 文字 */
-    font-size: 14px;
-}
+        /* 文字 */
+        font-size: 14px;
+    }
+
+
+    #profile-span {
+        font-size: 18px;
+        margin-block: 25px;
+    }
+
+
+
+
+
 
     /* ===========================
     スキル
@@ -172,7 +183,7 @@
     .skill-tabs {
         /* 見た目 */
         border: transparent;
-       
+
 
 
         /* サイズ */
@@ -196,7 +207,7 @@
         padding: 12px;
 
         border-radius: 10px;
-         background-color: #ddd;
+        background-color: #ddd;
 
 
         font-weight: 700;
@@ -347,7 +358,9 @@
     .work-home-url,
     .profile-url,
     .work-cat-url {
-        margin: auto;
+        margin-top: 20px;
+        margin-bottom: 15px;
+        margin-inline: auto;
     }
 
     /* ------------------------------------------------------------------------ */
