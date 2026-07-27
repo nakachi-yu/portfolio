@@ -748,20 +748,20 @@ header a.show {
 
 /* チェックマーク */
 .tab-content ul .skill-list li {
-  position: relative;
-  padding-left: 32px;
+    position: relative;
+    padding-left: 32px;
 }
 
 
 .tab-content ul .skill-list li::after {
-  content: "✓";
-  position: absolute;
-  left: 3px;
-  top: 0;
+    content: "✓";
+    position: absolute;
+    left: 3px;
+    top: 0;
 
-  color: #2525258f;
-  font-size: 17px;
-  font-weight: bolder;
+    color: #2525258f;
+    font-size: 17px;
+    font-weight: bolder;
 }
 
 .tab-content li {
@@ -951,9 +951,11 @@ header a.show {
     /* サイズ */
     width: fit-content;
 
+
     /* flex/Grid */
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 10px;
 }
 
@@ -1064,6 +1066,11 @@ header a.show {
 .work-portfolio-home,
 .work-portfolio-cat {
     height: 100%;
+}
+
+/* 家事代行サービスのレスポンシブ改行 */
+.cat-br{
+    display: none;
 }
 
 /* ===========================
