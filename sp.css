@@ -99,6 +99,29 @@
     /* ===========================
     profile
     =========================== */
+
+    /* 名前 */
+    #profile-my h2 {
+        /* 文字 */
+        font-size: 24px;
+
+        /* 余白 */
+        margin-bottom: 0px;
+    }
+
+    /* 希望職種 */
+    #job {
+        /* 見た目 */
+        font-size: 18px;
+
+        /* 余白 */
+        margin-bottom: 0px;
+    }
+
+    #profile-my {
+        gap: 10px;
+    }
+
     /* profile　と　経歴　の余白 */
     .about-grid {
         /* flex/Grid */
@@ -435,7 +458,8 @@
     /* ------------------------------------------------------------------------ */
 
 
-    @media screen and (max-width:430px){
+    @media screen and (max-width:430px) {
+
         /* 家事代行サービスのレスポンシブ改行 */
         .cat-br {
             display: block;
