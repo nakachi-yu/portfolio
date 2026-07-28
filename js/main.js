@@ -78,7 +78,7 @@ $(document).ready(function () {
             // ヘッダーのローディングアニメーション
             // --------------------
 
-             $('#work').css('display', 'none');
+            $('#work').css('display', 'none');
 
             // TOP,ABOUT,WORK
             setTimeout(function () {
@@ -507,6 +507,26 @@ $(document).ready(function () {
     // =============================================================
 
 
+
+
+    $(function () {
+
+        console.log($('acordion-header').length)
+        if ($(window).width() <= 480) {
+
+            $('.acordion-header').click(function () {
+                // $('.card h3, #work-technology ul, .acordion-content').toggleClass('show');
+                $(this).next('.acordion-content').stop().slideToggle(500);
+                $(this).find(".hamburger").toggleClass("active");
+                
+            });
+
+            
+                
+                
+            
+        }
+    });
 
 
 

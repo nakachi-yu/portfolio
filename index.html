@@ -10,7 +10,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Lexend&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="swiper.css">
-    
+
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="sp.css">
 
@@ -105,35 +105,41 @@
 
                 <article class="card timeline" id="profile-career">
 
-                    <h3>経歴</h3>
+                    <div class="acordion">
+                        <div class="acordion-header">
+                            <h3>経歴</h3><button class="hamburger"><span></span><span></span></button>
+                        </div>
 
-                    <ul class="timeline">
+                        <div class="acordion-content">
+                            <ul class="timeline">
 
-                        <li>
-                            <time datetime="2020-04">2020.04</time>
-                            <p>動物看護大学 入学</p>
-                        </li>
+                                <li>
+                                    <time datetime="2020-04">2020.04</time>
+                                    <p>動物看護大学 入学</p>
+                                </li>
 
-                        <li>
-                            <time datetime="2024-03">2024.03</time>
-                            <p>動物看護大学 卒業</p>
-                        </li>
+                                <li>
+                                    <time datetime="2024-03">2024.03</time>
+                                    <p>動物看護大学 卒業</p>
+                                </li>
 
-                        <li>
-                            <time datetime="2024-04">2024.04</time>
-                            <p>動物病院で勤務</p>
-                        </li>
+                                <li>
+                                    <time datetime="2024-04">2024.04</time>
+                                    <p>動物病院で勤務</p>
+                                </li>
 
-                        <li>
-                            <time datetime="2025-12">2025.12</time>
-                            <p>職業訓練校でWeb制作を学習</p>
-                        </li>
+                                <li>
+                                    <time datetime="2025-12">2025.12</time>
+                                    <p>職業訓練校でWeb制作を学習</p>
+                                </li>
 
-                        <li>
-                            <time datetime="2026-05">2026.05〜</time>
-                            <p>ポートフォリオ制作・自己学習中 <br>転職活動中 </p>
-                        </li>
+                                <li>
+                                    <time datetime="2026-05">2026.05〜</time>
+                                    <p>ポートフォリオ制作・自己学習中 <br>転職活動中 </p>
+                                </li>
 
+                        </div>
+                    </div>
                     </ul>
 
                 </article>
@@ -143,8 +149,8 @@
 
             <div class="card skills" id="profile-skills">
 
-                    <h2>スキル</h2>
-                
+                <h2>スキル</h2>
+
                 <section class="skills">
 
                     <div class="skill-tabs">
@@ -156,152 +162,152 @@
                     </div>
 
                     <div class="tab-content active" id="language">
-                    
-                            <ul>
-                                <li>
-                                    <span>
-                                        <img src="img/logos_html-5.png" alt="HTML">
-                                    </span>
 
-                                    <ul class="skill-list">
-                                        <li>セマンティックHTMLを意識したマークアップ</li>
-                                        <li>フォーム作成</li>
-                                        <li>適切なHTMLタグの使用</li>
-                                    </ul>
-                                    
-                                </li>
+                        <ul>
+                            <li>
+                                <span>
+                                    <img src="img/logos_html-5.png" alt="HTML">
+                                </span>
 
-                                <li>
-                                    <span id="css3">
-                                        <img src="img/css3.png" alt="css">
-                                    </span>
+                                <ul class="skill-list">
+                                    <li>セマンティックHTMLを意識したマークアップ</li>
+                                    <li>フォーム作成</li>
+                                    <li>適切なHTMLタグの使用</li>
+                                </ul>
 
-                                    <ul class="skill-list">
-                                        <li>Flexbox・Gridを用いたレイアウト構築</li>
-                                        <li>レスポンシブデザイン</li>
-                                        <li>CSSアニメーション</li>
-                                        <li>関連性のある分かりやすいクラス名を設計</li>
-                                    </ul>
-                                    
-                                </li>
+                            </li>
 
-                                <li>
-                                    <span>
-                                        <img src="img/logos_javascript.png" alt="">JavaScript
-                                    </span>
+                            <li>
+                                <span id="css3">
+                                    <img src="img/css3.png" alt="css">
+                                </span>
 
-                                    <ul class="skill-list">
-                                        <li>DOM操作</li>
-                                        <li>イベント処理</li>
-                                        <li>フォーム入力チェック</li>
-                                    </ul>
-                                
-                                </li>
+                                <ul class="skill-list">
+                                    <li>Flexbox・Gridを用いたレイアウト構築</li>
+                                    <li>レスポンシブデザイン</li>
+                                    <li>CSSアニメーション</li>
+                                    <li>関連性のある分かりやすいクラス名を設計</li>
+                                </ul>
 
-                                <li>
-                                    <span class="jquery-icon">
-                                        <img src="img/jquery-wordmark.png" alt="Jquery">
-                                    </span>
+                            </li>
 
-                                    <ul class="skill-list">
-                                        <li>タブ切り替え</li>
-                                        <li>スムーススクロール</li>
-                                        <li>フェードインアニメーション</li>
-                                        <li>ハンバーガーメニュー</li>
-                                        <li>アコーディオン</li>
-                                        <li>スライダー（Slick・Swiper）</li>
-                                    </ul>
-                                    
-                                </li>
-                            </ul>
-                        
+                            <li>
+                                <span>
+                                    <img src="img/logos_javascript.png" alt="">JavaScript
+                                </span>
+
+                                <ul class="skill-list">
+                                    <li>DOM操作</li>
+                                    <li>イベント処理</li>
+                                    <li>フォーム入力チェック</li>
+                                </ul>
+
+                            </li>
+
+                            <li>
+                                <span class="jquery-icon">
+                                    <img src="img/jquery-wordmark.png" alt="Jquery">
+                                </span>
+
+                                <ul class="skill-list">
+                                    <li>タブ切り替え</li>
+                                    <li>スムーススクロール</li>
+                                    <li>フェードインアニメーション</li>
+                                    <li>ハンバーガーメニュー</li>
+                                    <li>アコーディオン</li>
+                                    <li>スライダー（Slick・Swiper）</li>
+                                </ul>
+
+                            </li>
+                        </ul>
+
                     </div>
 
                     <div class="tab-content" id="design">
-                    
-                            <ul>
-                                <li>
-                                    <span>
-                                        <img src="img/figma-light.png" alt="">Figma
-                                    </span>
 
-                                    <ul class="skill-list">
-                                        <li>ワイヤーフレーム作成</li>
-                                        <li>デザインカンプ制作</li>
-                                        <li>Auto Layout</li>
-                                        <li>コンポーネント作成</li>
-                                        <li>プロトタイプ作成</li>
-                                    </ul>
+                        <ul>
+                            <li>
+                                <span>
+                                    <img src="img/figma-light.png" alt="">Figma
+                                </span>
 
-                                </li>
+                                <ul class="skill-list">
+                                    <li>ワイヤーフレーム作成</li>
+                                    <li>デザインカンプ制作</li>
+                                    <li>Auto Layout</li>
+                                    <li>コンポーネント作成</li>
+                                    <li>プロトタイプ作成</li>
+                                </ul>
 
-                                <li>
-                                    <span>
-                                        <img src="img/devicon_illustrator.png" alt="">Illustrator
-                                    </span>
+                            </li>
 
-                                    <ul class="skill-list">
-                                        <li>バナー制作</li>
-                                        <li>アイコン制作</li>
-                                        <li>図形・イラスト作成</li>
-                                        <li>ロゴ制作（基礎）</li>
-                                    </ul>
+                            <li>
+                                <span>
+                                    <img src="img/devicon_illustrator.png" alt="">Illustrator
+                                </span>
 
-                                </li>
+                                <ul class="skill-list">
+                                    <li>バナー制作</li>
+                                    <li>アイコン制作</li>
+                                    <li>図形・イラスト作成</li>
+                                    <li>ロゴ制作（基礎）</li>
+                                </ul>
 
-                                <li>
-                                    <span>
-                                        <img src="img/devicon_photoshop.png" alt="">Photoshop
-                                    </span>
+                            </li>
 
-                                    <ul class="skill-list">
-                                        <li>画像加工</li>
-                                        <li>切り抜き</li>
-                                        <li>色調補正</li>
-                                        <li>画像サイズ調整</li>
-                                        <li>Web用画像書き出し</li>
-                                    </ul>
-            
-                                </li>
+                            <li>
+                                <span>
+                                    <img src="img/devicon_photoshop.png" alt="">Photoshop
+                                </span>
 
-                            </ul>
-                        
+                                <ul class="skill-list">
+                                    <li>画像加工</li>
+                                    <li>切り抜き</li>
+                                    <li>色調補正</li>
+                                    <li>画像サイズ調整</li>
+                                    <li>Web用画像書き出し</li>
+                                </ul>
+
+                            </li>
+
+                        </ul>
+
                     </div>
 
 
                     <div class="tab-content" id="tool">
-                    
-                            <ul>
-                                <li>
-                                    <span>
-                                        <img src="img/github-icon.png" alt="">GitHub
 
-                                    </span>
+                        <ul>
+                            <li>
+                                <span>
+                                    <img src="img/github-icon.png" alt="">GitHub
 
-                                    <ul class="skill-list">
-                                        <li>リポジトリ作成・管理</li>
-                                        <li>ブランチ作成・管理</li>
-                                        <li>コミット・プッシュ・プル・マージ</li>
-                                        <li>プルリクエスト <br>（変更内容や使用技術を分かりやすく記載）</li>
-                                        <li>GitHub Pagesで公開</li>
-                                    </ul>
-                                    
-                                </li>
+                                </span>
 
-                                <li>
-                                    <span>
-                                        <img src="img/devicon_vscode.png">VS Code
-                                    </span>
+                                <ul class="skill-list">
+                                    <li>リポジトリ作成・管理</li>
+                                    <li>ブランチ作成・管理</li>
+                                    <li>コミット・プッシュ・プル・マージ</li>
+                                    <li>プルリクエスト <br>（変更内容や使用技術を分かりやすく記載）</li>
+                                    <li>GitHub Pagesで公開</li>
+                                </ul>
 
-                                    <ul class="skill-list">
-                                        <li>コーディング</li>
-                                        <li>開発環境構築</li>
-                                        <li>Live Serverで動作確認</li>
-                                        <li>コード整理</li>
-                                    </ul>
-                                </li>
-                            </ul>
-                        
+                            </li>
+
+                            <li>
+                                <span>
+                                    <img src="img/devicon_vscode.png">VS Code
+                                </span>
+
+                                <ul class="skill-list">
+                                    <li>コーディング</li>
+                                    <li>開発環境構築</li>
+                                    <li>Live Serverで動作確認</li>
+                                    <li>コード整理</li>
+                                </ul>
+                            </li>
+                        </ul>
+
                     </div>
 
                     <div class="tab-content" id="Learning">
@@ -315,9 +321,9 @@
                                 <li><span class="number">5</span><img src="img/typescript.png" alt="">TypeScript </li>
                             </ul>
 
-                                <p>目標：実務を意識しながら学習を続け、一人でも安心して業務を任せてもらえるエンジニアを目指しています。
-                                </p>
-                            
+                            <p>目標：実務を意識しながら学習を続け、一人でも安心して業務を任せてもらえるエンジニアを目指しています。
+                            </p>
+
                         </div>
                     </div>
 
@@ -398,58 +404,80 @@
                             <div class="work-info">
 
                                 <article class="card" id="work-project">
-                                    <h3>プロジェクト概要</h3>
+                                    <div class="acordion">
+                                        <div class="acordion-header">
+                                            <h3>プロジェクト概要</h3>
+                                            <button class="hamburger"><span></span><span></span></button>
+                                        </div>
+                                        <ul class="acordion-content">
+                                            <li>
+                                                <span>制作期間</span>
+                                                <p>2024.04 - 2024.05</p>
+                                            </li>
 
-                                    <ul>
-                                        <li>
-                                            <span>制作期間</span>
-                                            <p>2024.04 - 2024.05</p>
-                                        </li>
+                                            <li>
+                                                <span>担当範囲</span>
+                                                <p>デザイン / コーディング</p>
+                                            </li>
 
-                                        <li>
-                                            <span>担当範囲</span>
-                                            <p>デザイン / コーディング</p>
-                                        </li>
+                                            <li>
+                                                <span>ターゲット</span>
+                                                <p>猫シッターサービスの新規・既存利用者のうち、家事代行サービスの利用を検討している方。
+                                                </p>
+                                            </li>
 
-                                        <li>
-                                            <span>ターゲット</span>
-                                            <p>猫シッターサービスの新規・既存利用者のうち、家事代行サービスの利用を検討している方。
-                                            </p>
-                                        </li>
+                                            <li>
+                                                <span>目的</span>
+                                                <p>家事代行サービスの認知拡大と集客向上</p>
+                                            </li>
+                                        </ul>
 
-                                        <li>
-                                            <span>目的</span>
-                                            <p>家事代行サービスの認知拡大と集客向上</p>
-                                        </li>
-                                    </ul>
+                                    </div>
                                 </article>
 
                                 <article class="card" id="work-ingenuity">
-                                    <h3>工夫した点</h3>
+                                    <div class="acordion">
 
-                                    <ul class="check-list">
-                                        <li><span>情報の優先順位を整理</span>短時間で必要な情報を理解できるよう、情報の優先順位を整理したLP構成を設計。
-                                        </li>
-                                        <li><span>ファーストビューを改善</span>サービス内容が一目で伝わるよう、キャッチコピー・メインビジュアル・お問い合わせボタンを視線の流れを意識して配置。
-                                        </li>
-                                        <li><span>高齢者にも配慮したデザイン</span>文字サイズや余白を大きめに設定し、文字色と背景色のコントラストを高めることで、視認性と読みやすさを向上。
-                                        </li>
-                                        <li><span> 配色で安心感を演出</span>清潔感や信頼感を与えられるよう、メインカラーに青、ベースカラーに白を採用。アクセントカラーにオレンジを使用し、重要な要素へ視線を誘導。
-                                        </li>
-                                    </ul>
+                                        <div class="acordion-header">
+                                            <h3>工夫した点</h3>
+                                            <button class="hamburger"><span></span><span></span></button>
+                                        </div>
+                                        <div class="acordion-content">
+                                            <ul class="check-list">
+                                                <li><span>情報の優先順位を整理</span>短時間で必要な情報を理解できるよう、情報の優先順位を整理したLP構成を設計。
+                                                </li>
+                                                <li><span>ファーストビューを改善</span>サービス内容が一目で伝わるよう、キャッチコピー・メインビジュアル・お問い合わせボタンを視線の流れを意識して配置。
+                                                </li>
+                                                <li><span>高齢者にも配慮したデザイン</span>文字サイズや余白を大きめに設定し、文字色と背景色のコントラストを高めることで、視認性と読みやすさを向上。
+                                                </li>
+                                                <li><span>
+                                                        配色で安心感を演出</span>清潔感や信頼感を与えられるよう、メインカラーに青、ベースカラーに白を採用。アクセントカラーにオレンジを使用し、重要な要素へ視線を誘導。
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
                                 </article>
 
                                 <article class="card" id="work-technology">
 
-                                    <h3>使用技術</h3>
+                                    <div class="acordion">
+                                        <div class="acordion-header">
+                                            <h3>使用技術</h3>
+                                            <button class="hamburger"><span></span><span></span></button>
+                                        </div>
 
-                                    <ul>
-                                        <li><img src="img/logos_html-5.png" alt=""></li>
-                                        <li><img src="img/css3.png" alt=""></li>
-                                        <li><img src="img/jquery-wordmark.png" alt=""></li>
-                                        <li><img src="img/github-icon.png" alt=""></li>
-                                        <li><img src="img/figma-light.png" alt=""></li>
-                                    </ul>
+
+                                        <div class="acordion-content">
+                                            <ul class="technology-list">
+                                                <li><img src="img/logos_html-5.png" alt=""></li>
+                                                <li><img src="img/css3.png" alt=""></li>
+                                                <li><img src="img/jquery-wordmark.png" alt=""></li>
+                                                <li><img src="img/github-icon.png" alt=""></li>
+                                                <li><img src="img/figma-light.png" alt=""></li>
+                                            </ul>
+                                        </div>
+
+                                    </div>
 
                                 </article>
 
@@ -556,63 +584,82 @@
                             <div class="work-info">
 
                                 <article class="card" id="work-project">
-                                    <h3>プロジェクト概要</h3>
+                                    <div class="acordion">
+                                        <div class="acordion-header">
+                                            <h3>プロジェクト概要</h3>
+                                            <button class="hamburger"><span></span><span></span></button>
+                                        </div>
 
-                                    <ul>
-                                        <li>
-                                            <span>制作期間</span>
-                                            <p>2024.04 - 2024.05</p>
-                                        </li>
 
-                                        <li>
-                                            <span>担当範囲</span>
-                                            <p>デザイン / コーディング</p>
-                                        </li>
+                                        <ul class="acordion-content">
+                                            <li>
+                                                <span>制作期間</span>
+                                                <p>2024.04 - 2024.05</p>
+                                            </li>
 
-                                        <li>
-                                            <span>ターゲット</span>
-                                            <p>江戸川区、浦安市、市川市で猫シッターサービスの利用を検討している方。
-                                            </p>
-                                        </li>
+                                            <li>
+                                                <span>担当範囲</span>
+                                                <p>デザイン / コーディング</p>
+                                            </li>
 
-                                        <li>
-                                            <span>目的</span>
-                                            <p>猫専門ペットシッターの認知拡大と集客向上</p>
-                                        </li>
-                                    </ul>
+                                            <li>
+                                                <span>ターゲット</span>
+                                                <p>江戸川区、浦安市、市川市で猫シッターサービスの利用を検討している方。
+                                                </p>
+                                            </li>
+
+                                            <li>
+                                                <span>目的</span>
+                                                <p>猫専門ペットシッターの認知拡大と集客向上</p>
+                                            </li>
+                                        </ul>
+
+                                    </div>
                                 </article>
 
                                 <article class="card" id="work-ingenuity">
-                                    <h3>実装予定</h3>
+                                    <div class="acordion">
+                                        <div class="acordion-header">
+                                            <h3>実装予定</h3>
+                                            <button class="hamburger"><span></span><span></span></button>
+                                        </div>
 
-                                    <ul>
-                                        <li><span>料金シミュレーターの実装予定</span>
-                                            料金表だけでは合計金額が分かりにくいと感じたため、頭数や利用時間、オプションを選択すると料金を自動計算できるシミュレーターを実装予定です。利用前の不安を軽減し、料金を直感的に把握できるよう工夫しました。
+                                        <ul class="acordion-content">
+                                            <li><span>料金シミュレーターの実装予定</span>
+                                                料金表だけでは合計金額が分かりにくいと感じたため、頭数や利用時間、オプションを選択すると料金を自動計算できるシミュレーターを実装予定です。利用前の不安を軽減し、料金を直感的に把握できるよう工夫しました。
 
-                                        </li>
-                                        <li><span>入力しやすい予約フォーム</span>
-                                            予約フォームは文字入力だけでなく、日付や時間、サービス内容などを選択式にすることで、入力の負担を減らし、誰でもスムーズに予約できるよう設計しました。
+                                            </li>
+                                            <li><span>入力しやすい予約フォーム</span>
+                                                予約フォームは文字入力だけでなく、日付や時間、サービス内容などを選択式にすることで、入力の負担を減らし、誰でもスムーズに予約できるよう設計しました。
 
-                                        </li>
-                                        <li><span>オーナー様の人柄が伝わるデザイン</span>
-                                            オーナー様から「飼い主様とのご縁を大切にしたい」という想いを伺ったため、サービス紹介やプロフィールを充実させ、温かみのある配色や写真を取り入れることで、人柄や想いが伝わるデザインを意識しました。
+                                            </li>
+                                            <li><span>オーナー様の人柄が伝わるデザイン</span>
+                                                オーナー様から「飼い主様とのご縁を大切にしたい」という想いを伺ったため、サービス紹介やプロフィールを充実させ、温かみのある配色や写真を取り入れることで、人柄や想いが伝わるデザインを意識しました。
 
-                                        </li>
-                                    </ul>
+                                            </li>
+                                        </ul>
+                                    </div>
                                 </article>
 
                                 <article class="card" id="work-technology">
 
-                                    <h3>使用技術</h3>
+                                    <div class="acordion">
+                                        <div class="acordion-header">
+                                            <h3>使用技術</h3>
+                                            <button class="hamburger"><span></span><span></span></button>
+                                        </div>
 
-                                    <ul>
-                                        <li><img src="img/logos_html-5.png" alt=""></li>
-                                        <li><img src="img/css3.png" alt=""></li>
-                                        <li><img src="img/jquery-wordmark.png" alt=""></li>
-                                        <li><img src="img/react.png" alt=""></li>
-                                        <li><img src="img/github-icon.png" alt=""></li>
-                                        <li><img src="img/figma-light.png" alt=""></li>
-                                    </ul>
+                                        <div class="acordion-content">
+                                            <ul class="technology-list">
+                                                <li><img src="img/logos_html-5.png" alt=""></li>
+                                                <li><img src="img/css3.png" alt=""></li>
+                                                <li><img src="img/jquery-wordmark.png" alt=""></li>
+                                                <li><img src="img/react.png" alt=""></li>
+                                                <li><img src="img/github-icon.png" alt=""></li>
+                                                <li><img src="img/figma-light.png" alt=""></li>
+                                            </ul>
+                                        </div>
+                                    </div>
 
                                 </article>
 

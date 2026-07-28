@@ -391,7 +391,8 @@
     &~.swiper-button-prev,
     .swiper-button-prev {
         left: var(--swiper-navigation-sides-offset, -30px);
-        right: auto
+        right: auto;
+        top:50vh;
     }
 
     &.swiper-rtl .swiper-button-prev,
@@ -399,7 +400,8 @@
     &~.swiper-button-next,
     .swiper-button-next {
         left: auto;
-        right: var(--swiper-navigation-sides-offset, -30px)
+        right: var(--swiper-navigation-sides-offset, -30px);
+        top:50vh;
     }
 
     &.swiper-rtl .swiper-button-next,

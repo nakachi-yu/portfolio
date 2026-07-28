@@ -467,6 +467,104 @@
     }
 
 
+    /* アコーディオン */
+
+    .acordion-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+
+    .hamburger {
+        /* サイズ */
+
+        height: 30px;
+        width: 30px;
+
+        /* 配置 */
+        position: relative;
+        z-index: 2;
+
+        /* 余白 */
+        margin-left: auto;
+
+        border: none;
+
+        /* 見た目 */
+
+        cursor: pointer;
+
+        /* Flex/Grid */
+        display: flex;
+
+        background-color: #222;
+        border: #222 solid 1px;
+        border-radius: 100%;
+
+    }
+
+    .hamburger span {
+        /* 配置 */
+        position: absolute;
+        right: 50%;
+
+        /* サイズ */
+        width: 20px;
+        height: 3px;
+
+        /* 見た目 */
+        background: #e0e0e0;
+
+        /* アニメーション */
+        transform: translateX(-50%);
+        transition: 0.3s;
+    }
+
+    /* 一番上の棒 */
+    .hamburger span:nth-child(1) {
+        top: 13px;
+        right: -6px;
+    }
+
+    /* 一番下の棒 */
+    .hamburger span:nth-child(2) {
+        top: 13px;
+        right: -6px;
+        transform: translateX(-50%) rotate(90deg);
+    }
+
+    /* 一番下の棒 */
+    .hamburger.active span:nth-child(2) {
+        top: 13px;
+
+        transform: translateX(-50%) rotate(0deg);
+    }
+
+
+
+
+
+
+    .card h3 {
+        margin-bottom: 0px;
+        cursor: pointer;
+    }
+
+    .card h3.show {
+        margin-bottom: 30px;
+        cursor: pointer;
+    }
+
+    .acordion-content,
+    #work-technology ul {
+        display: none;
+    }
+
+    .acordion-content.show {
+        display: block;
+    }
+
 
     #work-concept h1 {
         font-size: clamp(14px, 7vw, 32px);
@@ -475,7 +573,9 @@
 
     }
 
-
+    #work-concept p {
+        font-size: 12px;
+    }
 
     .work-portfolio-home {
         /* flex/Grid */
@@ -531,14 +631,22 @@
         width: 100%;
     }
 
-    #work-technology ul {
+    #work-technology .technology-list {
         /* flex/Grid */
         display: flex;
         justify-content: center;
         align-items: center;
         gap: 30px;
         flex-wrap: wrap;
+
+        margin-top: 30px;
     }
+
+    .acordion-content .timeline,
+    .acordion-content li:first-child:not(#work-technology li:first-child) {
+        margin-top: 30px;
+    }
+
 
     #work-technology img {
         width: 60px;

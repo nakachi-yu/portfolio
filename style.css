@@ -347,6 +347,11 @@ header a.show {
     display: none;
 }
 
+/* アコーディオン */
+.acordion-content {
+    display: block;
+}
+
 /* ---------<<<ABOUTの上部>>>--------- */
 .about-grid {
     /* サイズ */
@@ -1069,7 +1074,7 @@ header a.show {
 }
 
 /* 家事代行サービスのレスポンシブ改行 */
-.cat-br{
+.cat-br {
     display: none;
 }
 
