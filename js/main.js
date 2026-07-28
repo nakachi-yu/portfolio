@@ -41,37 +41,7 @@ $(document).ready(function () {
 
             }, 600);
 
-            setTimeout(function () {
-                $('#loading').animate({
 
-                    right: '100%',
-                    width: '20%',
-
-                }, 600, function () {
-
-                    $('.loading-title-hide').addClass('active');
-
-                    $('#loading').animate({
-
-                        background: 'transparent'
-                    }, 800, function () {
-
-                        $('.loading-title-text').css('opacity', '0');
-                        $('.loading-sub-text').css('opacity', '0');
-
-                        $('.loading-title-hide').addClass('end');
-                        $('.loading-sub-hide').addClass('end');
-
-                        setTimeout(function () {
-
-                            $('#loading').css('display', 'none');
-
-                        }, 800);
-
-                    });
-                });
-
-            }, 1500);
 
 
             // --------------------
@@ -177,9 +147,132 @@ $(document).ready(function () {
     // TOPクリックアニメーション
     // --------------------
 
-    $('.top').click(function () {
+
+
+
+    if ($(window).width() <= 787) {
+
+        setTimeout(function () {
+            $('#loading').animate({
+
+                width: '100%',
+                height: '10%',
+                top: '0%',
+
+            }, 600, function () {
+
+                $('.loading-title-hide').addClass('active');
+
+                $('#loading').animate({
+
+                    background: 'transparent'
+                }, 800, function () {
+
+                    $('.loading-title-text').css('opacity', '0');
+                    $('.loading-sub-text').css('opacity', '0');
+
+                    $('.loading-title-hide').addClass('end');
+                    $('.loading-sub-hide').addClass('end');
+
+                    setTimeout(function () {
+
+                        $('#loading').css('display', 'none');
+
+                    }, 800);
+
+                });
+            });
+
+        }, 1500);
+
+    } else {
+
+        setTimeout(function () {
+            $('#loading').animate({
+
+                right: '100%',
+                width: '20%',
+
+            }, 600, function () {
+
+                $('.loading-title-hide').addClass('active');
+
+                $('#loading').animate({
+
+                    background: 'transparent'
+                }, 800, function () {
+
+                    $('.loading-title-text').css('opacity', '0');
+                    $('.loading-sub-text').css('opacity', '0');
+
+                    $('.loading-title-hide').addClass('end');
+                    $('.loading-sub-hide').addClass('end');
+
+                    setTimeout(function () {
+
+                        $('#loading').css('display', 'none');
+
+                    }, 800);
+
+                });
+            });
+
+        }, 1500);
+
+    }
+
+
+
+
+
+
+
+    if ($(window).width() <= 787) {
+
+        $('.top').click(function () {
+        // ==========================
+        // ローディング初期化
+        // ==========================
+        $('#work').css('display', 'none');
+
+        $('#loading').css({
+            display: 'flex',
+            width: '100%',
+            right: '0',
+            height: '100%',
+        });
+
+        // タイトル
+        $('.loading-title-text').css('opacity', '0');
+        $('.loading-title-mask').css({
+            width: '0%',
+            right: '0'
+        });
+
+        // サブタイトル
+        $('.loading-sub-text').css('opacity', '0');
+        $('.loading-sub-mask').css({
+            width: '0%',
+            right: '0'
+        });
+
+        // 白帯を元に戻す
+        $('.loading-title-hide').removeClass('active end');
+        $('.loading-sub-hide').removeClass('active end');
+
 
         // ==========================
+        // ローディングの関数　
+        // ==========================
+        loadingSP();
+
+         });
+
+} else {
+
+
+        $('.top').click(function () {
+            // ==========================
         // ローディング初期化
         // ==========================
         $('#work').css('display', 'none');
@@ -212,16 +305,25 @@ $(document).ready(function () {
         // ==========================
         // ローディングの関数　
         // ==========================
-        loading();
+        loadingPC();
 
-    });
+        });
+    }
+
+
+
+
+
+
+
+    
 
 
     // =============================================================
     // ローディングの関数　※外部サイトでのローディングが使えないのでクリック時だけ使用
     // =============================================================
 
-    function loading() {
+    function loadingPC() {
 
         // --------------------
         // タイトル白帯（左から右のマスク）
@@ -263,6 +365,7 @@ $(document).ready(function () {
                     width: '0%'
 
                 }, 600);
+
 
                 setTimeout(function () {
                     $('#loading').animate({
@@ -334,6 +437,121 @@ $(document).ready(function () {
         }, 300);
     }
 
+
+    function loadingSP() {
+
+        // --------------------
+        // タイトル白帯（左から右のマスク）
+        // --------------------
+        $('.loading-title-mask').animate({
+
+            width: '100%'
+
+        }, 600, function () {
+
+            $('.loading-title-text').css('opacity', '1');
+
+            $('.loading-title-mask').animate({
+
+                right: '100%',
+                width: '0%'
+
+            }, 600);
+
+        });
+
+        // --------------------
+        // タイトル白帯（下か上のマスク）
+        // --------------------
+
+        setTimeout(function () {
+
+            $('.loading-sub-mask').animate({
+
+                width: '100%'
+
+            }, 600, function () {
+
+                $('.loading-sub-text').css('opacity', '1');
+
+                $('.loading-sub-mask').animate({
+
+                    right: '100%',
+                    width: '0%'
+
+                }, 600);
+
+
+                setTimeout(function () {
+                    $('#loading').animate({
+
+                        width: '100%',
+                        height: '10%',
+                        top: '0%',
+
+                    }, 600, function () {
+
+                        $('.loading-title-hide').addClass('active');
+
+                        $('#loading').animate({
+
+                            background: 'transparent'
+                        }, 800, function () {
+
+                            $('.loading-title-text').css('opacity', '0');
+                            $('.loading-sub-text').css('opacity', '0');
+
+                            $('.loading-title-hide').addClass('end');
+                            $('.loading-sub-hide').addClass('end');
+
+                            setTimeout(function () {
+
+                                $('#loading').css('display', 'none');
+
+                            }, 800);
+
+                        });
+                    });
+
+                }, 1500);
+
+
+                // --------------------
+                // ヘッダーのローディングアニメーション
+                // --------------------
+
+                // TOP,ABOUT,WORK
+                setTimeout(function () {
+
+                    $('header li span').addClass('show');
+
+                }, 3500);
+
+                // 文字表示
+                setTimeout(function () {
+
+                    $('header a').addClass('show');
+
+                }, 3900);
+
+                // 白帯を下線にする
+                setTimeout(function () {
+
+                    $('header li span').addClass('hide');
+
+                }, 4500);
+
+                // ABOUTの選択中を表示
+                setTimeout(function () {
+
+                    showAbout();
+
+                }, 3200);
+
+            });
+
+        }, 300);
+    }
 
     // =============================================================
     // ABUTのアニメーション
@@ -511,20 +729,21 @@ $(document).ready(function () {
 
     $(function () {
 
-        console.log($('acordion-header').length)
+
+
         if ($(window).width() <= 480) {
 
             $('.acordion-header').click(function () {
                 // $('.card h3, #work-technology ul, .acordion-content').toggleClass('show');
                 $(this).next('.acordion-content').stop().slideToggle(500);
                 $(this).find(".hamburger").toggleClass("active");
-                
+
             });
 
-            
-                
-                
-            
+
+
+
+
         }
     });
 
