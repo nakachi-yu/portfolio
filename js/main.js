@@ -156,6 +156,17 @@ $(document).ready(function () {
 
 
     // =============================================================
+    // SP経歴ボタンアニメーション
+    // =============================================================
+    $('#acordion-header-Career').click(function () {
+        // 経歴アニメーション
+        Careeranimate();
+    });
+
+
+
+
+    // =============================================================
     // HEADER内のナビボタン　クリックアニメーション（上部に移動）
     // =============================================================
 
@@ -624,8 +635,15 @@ $(document).ready(function () {
 
         }, 200);
 
-
         // 経歴アニメーション
+        setTimeout(function () {
+        Careeranimate();
+        });
+    }
+
+
+    // 経歴アニメーション関数
+    function Careeranimate() {
         $('.timeline').removeClass('active');
         $('.timeline li').removeClass('show');
 
@@ -650,8 +668,9 @@ $(document).ready(function () {
             });
 
         }, 700);
-
     }
+
+
 
     // スクロール関数
     function scrollAbout() {
@@ -729,7 +748,7 @@ $(document).ready(function () {
 
         });
         $(window).on('scroll', function () {
-            console.log($(window).width());
+            
             scrollWork();
         });
 
