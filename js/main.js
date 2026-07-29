@@ -155,6 +155,14 @@ $(document).ready(function () {
     }, 300);
 
 
+    // =============================================================
+    // HEADER内のナビボタン　クリックアニメーション（上部に移動）
+    // =============================================================
+
+    $('header li').click(function () {
+        $('html, body').animate({ scrollTop: 0 }, 300); // 300ミリ秒かけて移動
+    });
+
 
     // =============================================================
     // ABOUTのスキル項目クリックアニメーション
@@ -555,9 +563,9 @@ $(document).ready(function () {
                 $('#profile-career,#profile-skills').removeClass('show');
 
                 // スクロール位置を先頭に
-                $(window).scrollTop($('#profile').offset().top-100);
+                $(window).scrollTop($('#profile').offset().top - 100);
 
-                
+
 
             }, 200);
 
@@ -820,15 +828,15 @@ $(document).ready(function () {
 
 
 
-document.body.scrollHeight
-document.body.clientHeight
-document.querySelector('main').scrollHeight
+    document.body.scrollHeight
+    document.body.clientHeight
+    document.querySelector('main').scrollHeight
 
 
-console.log(document.body.scrollHeight);
-console.log(document.body.clientHeight);
-console.log(document.querySelector('main').scrollHeight
-);
+    console.log(document.body.scrollHeight);
+    console.log(document.body.clientHeight);
+    console.log(document.querySelector('main').scrollHeight
+    );
 
 
 
