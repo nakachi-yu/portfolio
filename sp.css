@@ -81,6 +81,11 @@
 
         /* 余白 */
         padding: clamp(10px, 2vw, 50px);
+
+        position: fixed;
+        top: 0px;
+        left: 0px;
+        
     }
 
     header nav {
