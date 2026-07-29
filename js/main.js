@@ -230,82 +230,82 @@ $(document).ready(function () {
     if ($(window).width() <= 787) {
 
         $('.top').click(function () {
-        // ==========================
-        // ローディング初期化
-        // ==========================
-        $('#work').css('display', 'none');
+            // ==========================
+            // ローディング初期化
+            // ==========================
+            $('#work').css('display', 'none');
 
-        $('#loading').css({
-            display: 'flex',
-            width: '100%',
-            right: '0',
-            height: '100%',
+            $('#loading').css({
+                display: 'flex',
+                width: '100%',
+                right: '0',
+                height: '100%',
+            });
+
+            // タイトル
+            $('.loading-title-text').css('opacity', '0');
+            $('.loading-title-mask').css({
+                width: '0%',
+                right: '0'
+            });
+
+            // サブタイトル
+            $('.loading-sub-text').css('opacity', '0');
+            $('.loading-sub-mask').css({
+                width: '0%',
+                right: '0'
+            });
+
+            // 白帯を元に戻す
+            $('.loading-title-hide').removeClass('active end');
+            $('.loading-sub-hide').removeClass('active end');
+
+
+            // ==========================
+            // ローディングの関数　
+            // ==========================
+            loadingSP();
+
         });
 
-        // タイトル
-        $('.loading-title-text').css('opacity', '0');
-        $('.loading-title-mask').css({
-            width: '0%',
-            right: '0'
-        });
-
-        // サブタイトル
-        $('.loading-sub-text').css('opacity', '0');
-        $('.loading-sub-mask').css({
-            width: '0%',
-            right: '0'
-        });
-
-        // 白帯を元に戻す
-        $('.loading-title-hide').removeClass('active end');
-        $('.loading-sub-hide').removeClass('active end');
-
-
-        // ==========================
-        // ローディングの関数　
-        // ==========================
-        loadingSP();
-
-         });
-
-} else {
+    } else {
 
 
         $('.top').click(function () {
             // ==========================
-        // ローディング初期化
-        // ==========================
-        $('#work').css('display', 'none');
+            // ローディング初期化
+            // ==========================
+            $('#work').css('display', 'none');
 
-        $('#loading').css({
-            display: 'flex',
-            width: '100%',
-            right: '0',
-        });
+            $('#loading').css({
+                display: 'flex',
+                width: '100%',
+                right: '0',
+            });
 
-        // タイトル
-        $('.loading-title-text').css('opacity', '0');
-        $('.loading-title-mask').css({
-            width: '0%',
-            right: '0'
-        });
+            // タイトル
+            $('.loading-title-text').css('opacity', '0');
+            $('.loading-title-mask').css({
+                width: '0%',
+                right: '0'
+            });
 
-        // サブタイトル
-        $('.loading-sub-text').css('opacity', '0');
-        $('.loading-sub-mask').css({
-            width: '0%',
-            right: '0'
-        });
+            // サブタイトル
+            $('.loading-sub-text').css('opacity', '0');
+            $('.loading-sub-mask').css({
+                width: '0%',
+                right: '0'
+            });
 
-        // 白帯を元に戻す
-        $('.loading-title-hide').removeClass('active end');
-        $('.loading-sub-hide').removeClass('active end');
+            // 白帯を元に戻す
+            $('.loading-title-hide').removeClass('active end');
+            $('.loading-sub-hide').removeClass('active end');
 
 
-        // ==========================
-        // ローディングの関数　
-        // ==========================
-        loadingPC();
+            // ==========================
+            // ローディングの関数　
+            // ==========================
+            loadingPC();
 
         });
     }
@@ -316,7 +316,7 @@ $(document).ready(function () {
 
 
 
-    
+
 
 
     // =============================================================
@@ -557,12 +557,81 @@ $(document).ready(function () {
     // ABUTのアニメーション
     // =============================================================
 
+    if ($(window).width() <= 787) {
+
+        $('.about').on('click', function () {
+
+            // WORK表示処理
+            $('header li').removeClass('active');
+            $('.about').addClass('active');
+
+            // Workを逆再生
+            $('#work-concept,#work-project,#work-ingenuity,#work-technology')
+                .removeClass('show');
+
+            // // アニメーション完了後に切替
+            setTimeout(function () {
+
+                $('#work').hide();
+                $('#profile').show();
+
+                // 最初から表示
+                $('#profile-my').addClass('show');
+
+                // 毎回リセット
+                $('#profile-career,#profile-skills').removeClass('show');
+
+                // スクロール位置を先頭に
+                $(window).scrollTop($('#profile').offset().top);
+
+            }, 200);
+
+        });
+        $(window).on('scroll', function () {
+            console.log($(window).width());
+            scrollAbout();
+        });
+
+    } else {
+        // --------------------
+        // ABUTクリックアニメーション
+        // --------------------
+        $('.about').on('click', function () {
+            showAbout();
+        });
+    }
+
     // --------------------
-    // ABUTクリックアニメーション
+    // SCROLLクリック関数設定
     // --------------------
-    $('.about').on('click', function () {
-        showAbout();
-    });
+    function scrollAbout() {
+        $('#profile-career,#profile-skills').each(function () {
+
+            const target = $(this).offset().top;
+            const scroll = $(window).scrollTop();
+            const windowHeight = $(window).height();
+
+            if (scroll > target - windowHeight + 150) {
+                $(this).addClass('show');
+            }
+
+        });
+    }
+
+    function scrollWork() {
+        
+        $('#work-project,#work-ingenuity,#work-technology').each(function () {
+
+            const target = $(this).offset().top;
+            const scroll = $(window).scrollTop();
+            const windowHeight = $(window).height();
+
+            if (scroll > target - windowHeight + 150) {
+                $(this).addClass('show');
+            }
+
+        });
+    }
 
     // --------------------
     // ABOUTクリック関数設定
@@ -634,8 +703,6 @@ $(document).ready(function () {
     // --------------------
     // これからの学習クリック・ホバーアニメーション
     // --------------------
-
-
     $("#Learning-btn").on("mouseenter click", function () {
 
         // 一度リセット    
@@ -654,7 +721,6 @@ $(document).ready(function () {
 
         });
 
-
     });
 
     document.querySelectorAll('*').forEach(el => {
@@ -663,24 +729,63 @@ $(document).ready(function () {
         }
     });
 
-
-
     // =============================================================
     // workのアニメーション
     // =============================================================
 
-    // --------------------
-    // WORKクリックアニメーション
-    // --------------------
-    $('.work').click(function () {
-        showWork();
-    });
+
+    if ($(window).width() <= 787) {
+
+        $('.work').on('click', function () {
+
+            console.log('ok');
+
+            // about表示処理
+            $('header li').removeClass('active');
+            $('.work').addClass('active');
+
+            // aboutを逆再生
+            $('#profile-my,#profile-career,#profile-skills')
+                .removeClass('show');
+
+            // アニメーション完了後に切替
+            setTimeout(function () {
+
+                $('#profile').hide();
+                $('#work').show();
+                $('#work-concept').addClass('show');
+
+                // 毎回リセット
+                $('#work-project,#work-ingenuity,#work-technology').removeClass('show');
+
+                // スクロール位置を先頭に
+                $(window).scrollTop($('#profile').offset().top);
+
+            }, 200);
+
+        });
+        $(window).on('scroll', function () {
+            console.log($(window).width());
+            scrollWork();
+        });
+
+    } else {
+        // --------------------
+        // WORKクリックアニメーション
+        // --------------------
+        $('.work').click(function () {
+            showWork();
+        });
+    }
+
+
 
     // --------------------
     // WORKクリック関数設定
     // --------------------
     function showWork() {
 
+        // about表示処理
         $('header li').removeClass('active');
         $('.work').addClass('active');
 
@@ -729,8 +834,6 @@ $(document).ready(function () {
 
     $(function () {
 
-
-
         if ($(window).width() <= 480) {
 
             $('.acordion-header').click(function () {
@@ -739,10 +842,6 @@ $(document).ready(function () {
                 $(this).find(".hamburger").toggleClass("active");
 
             });
-
-
-
-
 
         }
     });
