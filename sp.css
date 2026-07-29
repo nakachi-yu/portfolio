@@ -29,14 +29,17 @@
 
     main {
         /* サイズ */
-        height: 110%;
+        min-height: 100dvh;
+        height: auto;
         padding: 20px;
 
         /* 余白 */
         margin-top: calc(var(--sidebar-height) + 30px);
         margin-left: 0;
+    }
 
-
+    .vanta-canvas{
+        height: 100% !important;
     }
 
     section {
@@ -62,10 +65,10 @@
     /* ------------------------------------------------------------------------ */
 
     #loading {
-    /* サイズ */
-    width: 100vw;
-    height: 100%;
-}
+        /* サイズ */
+        width: 100vw;
+        height: 100%;
+    }
 
 
     /* ------------------------------------------------------------------------ */
@@ -101,22 +104,30 @@
     /* ----ABOUT---- */
     /* ------------------------------------------------------------------------ */
 
-    #profile-my, #work-concept {
+    #profile-my,
+    #work-concept {
         transform: translateX(-500px);
     }
 
-    #profile-career, #work-project, #work-technology {
+    #profile-career,
+    #work-project,
+    #work-technology {
         transform: translateX(500px);
     }
 
-    #profile-skills, #work-ingenuity {
+    #profile-skills,
+    #work-ingenuity {
         transform: translateX(-500px);
     }
 
     #profile-my,
     #profile-career,
-    #profile-skills, #work-concept, #work-project, #work-technology,#work-ingenuity{
-        transition: all 2s cubic-bezier(.22,1,.36,1);
+    #profile-skills,
+    #work-concept,
+    #work-project,
+    #work-technology,
+    #work-ingenuity {
+        transition: all 2s cubic-bezier(.22, 1, .36, 1);
     }
 
     /* ===========================

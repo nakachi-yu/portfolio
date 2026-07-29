@@ -555,7 +555,9 @@ $(document).ready(function () {
                 $('#profile-career,#profile-skills').removeClass('show');
 
                 // スクロール位置を先頭に
-                $(window).scrollTop($('#profile').offset().top);
+                $(window).scrollTop($('#profile').offset().top-100);
+
+                
 
             }, 200);
 
@@ -818,10 +820,15 @@ $(document).ready(function () {
 
 
 
+document.body.scrollHeight
+document.body.clientHeight
+document.querySelector('main').scrollHeight
 
 
-
-
+console.log(document.body.scrollHeight);
+console.log(document.body.clientHeight);
+console.log(document.querySelector('main').scrollHeight
+);
 
 
 

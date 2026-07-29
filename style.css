@@ -46,9 +46,6 @@ main {
     margin-left: var(--sidebar-width);
     padding: 60px;
 
-    /* サイズ */
-    height: 100vh;
-
     /* flex/Grid */
     display: flex;
     justify-content: center;
