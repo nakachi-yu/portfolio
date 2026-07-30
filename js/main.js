@@ -4,13 +4,21 @@ $(document).ready(function () {
     // ローディングのアニメーション
     // =============================================================
 
+   
+
     if ($(window).width() <= 787) {
 
+          
+
+        const headerHeight = ($('header').height()-10)+'px';
+
         setTimeout(function () {
+ console.log(headerHeight);
+
             $('#loading').animate({
 
                 width: '100%',
-                height: '10%',
+                height: headerHeight,
                 top: '0%',
 
             }, 600, function () {

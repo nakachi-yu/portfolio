@@ -24,7 +24,7 @@
 
     :root {
         /* サイズ */
-        --sidebar-height: 8%;
+        --sidebar-height: 10vh;
     }
 
     main {
@@ -34,11 +34,11 @@
         padding: 20px;
 
         /* 余白 */
-        margin-top: calc(var(--sidebar-height) + 30px);
+        margin-top: var(--sidebar-height);
         margin-left: 0;
     }
 
-    .vanta-canvas{
+    .vanta-canvas {
         height: 100% !important;
     }
 
@@ -58,7 +58,9 @@
         padding: 20px;
     }
 
-
+    h2{
+        font-size: 24px;
+    }
 
     /* ------------------------------------------------------------------------ */
     /* ----loading---- */
@@ -68,8 +70,15 @@
         /* サイズ */
         width: 100vw;
         height: 100%;
+
+        margin-top: 10px;
+        margin-bottom: 20px;
     }
 
+    .loading-title-text,
+    .loading-sub-text {
+        font-size: 20px;
+    }
 
     /* ------------------------------------------------------------------------ */
     /* ----HEADER---- */
@@ -85,7 +94,9 @@
         position: fixed;
         top: 0px;
         left: 0px;
-        
+
+        box-sizing: border-box;
+
     }
 
     header nav {

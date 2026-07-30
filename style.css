@@ -106,8 +106,7 @@ ul {
 }
 
 /* ---------<<<白帯>>>--------- */
-.loading-title,
-.loading-sub {
+.loading-title{
     /* 配置 */
     position: relative;
 
@@ -120,6 +119,9 @@ ul {
 .loading-sub-text {
     /* 文字 */
     white-space: nowrap;
+     font-size: 32px;
+     text-align: center;
+     
 
     /* 見た目 */
     color: #fff;
@@ -130,16 +132,6 @@ ul {
     z-index: 1;
 }
 
-.loading-title-text {
-    /* 文字 */
-    font-size: 32px;
-}
-
-.loading-sub-text {
-    /* 文字 */
-    font-size: 32px;
-    text-align: center;
-}
 
 /* ---------<<<縮んだ後の白帯>>>--------- */
 .loading-title-mask,
