@@ -58,8 +58,8 @@
         padding: 20px;
     }
 
-    h2{
-        font-size: 24px;
+    h2 {
+        font-size: 18px;
     }
 
     /* ------------------------------------------------------------------------ */
@@ -206,6 +206,7 @@
     .profile-text p {
         /* 文字 */
         font-size: 14px;
+        margin-inline: 20px;
     }
 
 
@@ -620,11 +621,17 @@
         font-size: clamp(14px, 7vw, 32px);
         margin-bottom: 30px;
         white-space: nowrap;
+        margin-inline: 20px;
 
+    }
+
+    #work-concept h2 {
+        margin-inline: 20px;
     }
 
     #work-concept p {
         font-size: 12px;
+        margin-inline: 20px;
     }
 
     .work-portfolio-home {
