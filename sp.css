@@ -1,0 +1,741 @@
+@charset "UTF-8";
+
+/* ==================== */
+/* スマホ */
+/* ==================== */
+
+@media screen and (max-width:480px) {
+
+    /* ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ */
+    /* ----共通---- */
+    /* ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ */
+
+    /* リセットCSS */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        /* スクロールバー */
+        overflow-y: auto;
+    }
+
+    :root {
+        /* サイズ */
+        --sidebar-height: 10vh;
+    }
+
+    main {
+        /* サイズ */
+        min-height: 100dvh;
+        height: auto;
+        padding: 20px;
+
+        /* 余白 */
+        margin-top: var(--sidebar-height);
+        margin-left: 0;
+    }
+
+    .vanta-canvas {
+        height: 100% !important;
+    }
+
+    section {
+        margin-top: 30px;
+        width: 95%;
+        height: 100%;
+
+    }
+
+    .card {
+        /* サイズ */
+        width: 100%;
+        height: 100%;
+
+        /* 余白 */
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    /* ------------------------------------------------------------------------ */
+    /* ----loading---- */
+    /* ------------------------------------------------------------------------ */
+
+    #loading {
+        /* サイズ */
+        width: 100vw;
+        height: 100%;
+
+        margin-top: 10px;
+        margin-bottom: 20px;
+    }
+
+    .loading-title-text,
+    .loading-sub-text {
+        font-size: 20px;
+    }
+
+    /* ------------------------------------------------------------------------ */
+    /* ----HEADER---- */
+    /* ------------------------------------------------------------------------ */
+    header {
+        /* サイズ */
+        height: var(--sidebar-height);
+        width: 100vw;
+
+        /* 余白 */
+        padding: clamp(10px, 2vw, 50px);
+
+        position: fixed;
+        top: 0px;
+        left: 0px;
+
+        box-sizing: border-box;
+
+    }
+
+    header nav {
+        /* flex/Grid */
+        align-items: center;
+    }
+
+    header ul {
+        /* 余白 */
+        gap: clamp(30px, 20vw, 60px);
+
+        /* flex/Grid */
+        flex-direction: row;
+    }
+
+    header small {
+        display: none;
+    }
+
+    /* ------------------------------------------------------------------------ */
+    /* ----ABOUT---- */
+    /* ------------------------------------------------------------------------ */
+
+    #profile-my,
+    #work-concept {
+        transform: translateX(-500px);
+    }
+
+    #profile-career,
+    #work-project,
+    #work-technology {
+        transform: translateX(500px);
+    }
+
+    #profile-skills,
+    #work-ingenuity {
+        transform: translateX(-500px);
+    }
+
+    #profile-my,
+    #profile-career,
+    #profile-skills,
+    #work-concept,
+    #work-project,
+    #work-technology,
+    #work-ingenuity {
+        transition: all 2s cubic-bezier(.22, 1, .36, 1);
+    }
+
+    /* ===========================
+    profile
+    =========================== */
+
+    /* 名前 */
+    #profile-my h2 {
+        /* 文字 */
+        font-size: 24px;
+
+        /* 余白 */
+        margin-bottom: 0px;
+    }
+
+    /* 希望職種 */
+    #job {
+        /* 見た目 */
+        font-size: 18px;
+
+        /* 余白 */
+        margin-bottom: 0px;
+    }
+
+    #profile-my {
+        gap: 10px;
+    }
+
+    /* profile　と　経歴　の余白 */
+    .about-grid {
+        /* flex/Grid */
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    /* profileの文章を縦 */
+    .profile {
+        flex-direction: column;
+    }
+
+    .profile-img {
+        width: 80%;
+    }
+
+    .profile h2 {
+        font-size: 36px;
+    }
+
+    /* 名前　と　志望 */
+    .profile-text-title {
+        /* flex/Grid */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 0;
+    }
+
+    .profile-text p {
+        /* 文字 */
+        font-size: 14px;
+        margin-inline: 20px;
+    }
+
+
+    #profile-span {
+        font-size: 18px;
+        margin-block: 25px;
+    }
+
+
+
+
+
+
+    /* ===========================
+    スキル
+    =========================== */
+
+    /* スキル全体*/
+    #profile-skills {
+        height: 700px;
+    }
+
+    /* タブ　と　スクロール内容 */
+    .skills {
+        height: 90%;
+        border: transparent;
+    }
+
+    /* --------タブ--------*/
+    #profile-skills .skill-tabs {
+        height: 130px;
+    }
+
+
+    .tab-bg {
+        display: none;
+    }
+
+    .tab-btn:hover,
+    .tab-btn:active,
+    .tab-btn.active {
+        /* 見た目 */
+        background: #222;
+
+        /* アニメーション */
+        transition: all .5s;
+    }
+
+    /* ボタンひとまとめ */
+    .skill-tabs {
+        /* 見た目 */
+        border: transparent;
+
+
+
+        /* サイズ */
+        width: 100%;
+
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        /* 高さが足りずautoになり下の部分の高さが縮むため揃えるために追加 */
+        gap: 8px;
+
+        /* 余白 */
+        margin-bottom: 20px;
+
+    }
+
+    .tab-btn {
+        width: 100%;
+        height: 100%;
+
+        padding: 12px;
+
+        border-radius: 10px;
+        background-color: #ddd;
+
+
+        font-weight: 700;
+        line-height: 1.3;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+
+
+
+
+
+
+    /*--------内容-------- */
+    #profile-skills .tab-content {
+        height: 450px;
+    }
+
+    /* ulの外枠 */
+    .tab-content {
+        padding: clamp(10px, 2vw, 30px);
+        border: 1px solid #e5e5e5;
+    }
+
+    .tab-content ul {
+        /* flex/Grid */
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+
+        /* サイズ */
+        height: 100%;
+    }
+
+    /* アイコン　と　箇条書き */
+    .tab-content li {
+        /* 文字 */
+        font-weight: 500;
+
+        /* flex/Grid */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    /* 箇条書き */
+    .tab-content ul .skill-list {
+        /* flex/Grid */
+        justify-content: flex-start;
+
+        /* サイズ */
+        width: fit-content;
+        height: fit-content;
+    }
+
+    /* 箇条書きの各一文 */
+    .tab-content ul .skill-list li {
+        /* flex/Grid */
+        align-items: flex-start;
+
+        /* サイズ */
+        margin-bottom: 0;
+
+        /* 文字 */
+        font-size: 14px;
+    }
+
+
+    /* -------アイコン------- */
+    /* 全体の画像 */
+    .tab-content img {
+        width: 80px;
+    }
+
+    /* jquery画像 */
+    .jquery-icon {
+        /* サイズ */
+        width: 110px;
+    }
+
+    /* .css3画像 */
+    #css3 {
+        flex-shrink: 0;
+    }
+
+    /* 一番上のアイコンに余白 */
+    .tab-content ul:first-child li:first-child {
+        margin-top: 30px;
+    }
+
+    /* vscodeと揃えるためにgithubを左に20px移動 */
+    #tool .skill-list li:first-child span {
+        /* 余白 */
+        margin-left: 20px;
+    }
+
+    /* これからの学習の画像 */
+    #Learning .skill-list img {
+        width: 80px;
+    }
+
+
+    /* ------これからの学習-------*/
+    #Learning .skill-list {
+        height: 100%;
+    }
+
+    /* 縦並びに変えた */
+    #Learning .skill-list ul {
+        /* flex/Grid */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 80px;
+    }
+
+    /* ------三角形△の図形------  */
+    #Learning .skill-list li:not(:last-child)::after {
+        /* 見た目 */
+        border-right: 15px solid transparent;
+        border-left: 15px solid transparent;
+        border-top: 25px solid #555555;
+
+        /* 配置 */
+        right: 43%;
+        top: 170px;
+
+        /* アニメーション */
+        transform: translateY(-10px);
+    }
+
+    #Learning .skill-list li:not(:last-child).show::after {
+        /* アニメーション */
+        transform: translateY(0);
+    }
+
+
+
+    /* ------------------------------------------------------------------------ */
+    /* ----外部URLのボタン---- */
+    /* ------------------------------------------------------------------------ */
+
+    .work-home-url,
+    .profile-url,
+    .work-cat-url {
+        width: 100%;
+
+        margin-top: 20px;
+        margin-bottom: 15px;
+        margin-inline: auto;
+
+        padding-inline: clamp(10px, 2vw, 20px);
+        padding-block: clamp(10px, 2vw, 10px);
+
+        gap: clamp(0px, 2vw, 5px);
+
+        border-radius: 5px;
+    }
+
+    .work-home-url,
+    .work-cat-url {
+        font-size: clamp(10px, 3vw, 14px);
+    }
+
+    .work-cat-url {
+        /* 見た目 */
+        background-color: rgba(243, 170, 196, 1);
+        color: #3f3f3f;
+        box-shadow: inset 0px 0px 20px 0px rgba(0, 0, 0, 0.3);
+        padding-inline: clamp(5px, 2vw, 20px);
+        padding-block: clamp(5px, 2vw, 10px);
+
+        /* 文字 */
+        font-weight: 800;
+
+        /* flex/Grid */
+        justify-content: center;
+        gap: clamp(0px, 3vw, 5px);
+    }
+
+    .work-cat-url span {
+        padding-inline: 5px;
+        border-radius: 5px;
+        margin-left: 0px;
+    }
+
+    .work-cat-url img,
+    .work-home-url img {
+        width: clamp(15px, 3vw, 30px);
+        height: clamp(15px, 3vw, 30px);
+        display: none;
+    }
+
+
+    /* CATの切り替えボタン */
+    .work-moc ul li button {
+        font-weight: 600;
+        font-size: clamp(12px, 2vw, 16px);
+        width: clamp(65px, 5vw, 70px);
+        height: clamp(30px, 5vw, 70px);
+        margin-top: 10px;
+
+        border-radius: 5px;
+    }
+
+
+    .work-moc ul {
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        gap: 10px 5px;
+
+
+    }
+
+    /* ------------------------------------------------------------------------ */
+    /* ----work---- */
+    /* ------------------------------------------------------------------------ */
+
+
+    @media screen and (max-width:430px) {
+
+        /* 家事代行サービスのレスポンシブ改行 */
+        .cat-br {
+            display: block;
+        }
+    }
+
+
+    /* アコーディオン */
+
+    .acordion-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+
+    .hamburger {
+        /* サイズ */
+
+        height: 30px;
+        width: 30px;
+
+        /* 配置 */
+        position: relative;
+        z-index: 2;
+
+        /* 余白 */
+        margin-left: auto;
+
+        border: none;
+
+        /* 見た目 */
+
+        cursor: pointer;
+
+        /* Flex/Grid */
+        display: flex;
+
+        background-color: #222;
+        border: #222 solid 1px;
+        border-radius: 100%;
+
+    }
+
+    .hamburger span {
+        /* 配置 */
+        position: absolute;
+        right: 50%;
+
+        /* サイズ */
+        width: 20px;
+        height: 3px;
+
+        /* 見た目 */
+        background: #e0e0e0;
+
+        /* アニメーション */
+        transform: translateX(-50%);
+        transition: 0.3s;
+    }
+
+    /* 一番上の棒 */
+    .hamburger span:nth-child(1) {
+        top: 13px;
+        right: -6px;
+    }
+
+    /* 一番下の棒 */
+    .hamburger span:nth-child(2) {
+        top: 13px;
+        right: -6px;
+        transform: translateX(-50%) rotate(90deg);
+    }
+
+    /* 一番下の棒 */
+    .hamburger.active span:nth-child(2) {
+        top: 13px;
+
+        transform: translateX(-50%) rotate(0deg);
+    }
+
+
+
+
+
+
+    .card h3 {
+        margin-bottom: 0px;
+        cursor: pointer;
+    }
+
+    .card h3.show {
+        margin-bottom: 30px;
+        cursor: pointer;
+    }
+
+    .acordion-content,
+    #work-technology ul {
+        display: none;
+    }
+
+    .acordion-content.show {
+        display: block;
+    }
+
+
+    #work-concept h1 {
+        font-size: clamp(14px, 7vw, 32px);
+        margin-bottom: 30px;
+        white-space: nowrap;
+        margin-inline: 20px;
+
+    }
+
+    #work-concept h2 {
+        margin-inline: 20px;
+    }
+
+    #work-concept p {
+        font-size: 12px;
+        margin-inline: 20px;
+    }
+
+    .work-portfolio-home {
+        /* flex/Grid */
+        display: flex;
+        flex-direction: column;
+
+        /* 余白 */
+        margin-bottom: 30px;
+    }
+
+
+
+
+    #work-concept {
+        /* 見た目 */
+        padding: 20px;
+        height: 100%;
+
+        /* flex/Grid */
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .work-info {
+        /* flex/Grid */
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* ===========================
+   概要 
+=========================== */
+    .work-info .card:first-child {
+        /* サイズ */
+        width: 100%;
+    }
+
+    /* ===========================
+   工夫した点 
+=========================== */
+    .work-info .card:nth-child(2) {
+        /* サイズ */
+        width: 100%;
+    }
+
+
+    /* ===========================
+   使用技術
+=========================== */
+    .work-info .card:last-child {
+        /* サイズ */
+        width: 100%;
+    }
+
+    #work-technology .technology-list {
+        /* flex/Grid */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        flex-wrap: wrap;
+
+        margin-top: 30px;
+    }
+
+    .acordion-content .timeline,
+    .acordion-content li:first-child:not(#work-technology li:first-child) {
+        margin-top: 30px;
+    }
+
+
+    #work-technology img {
+        width: 60px;
+    }
+
+
+    .swiper-pagination-fraction {
+        /* background-color: #222;
+    border-radius: 100%;
+
+    width: 50px;
+    height: 50px;
+
+    font-size: 16px; */
+
+        display: none;
+    }
+
+
+
+    /* ------------------------------------------------------------------------ */
+    /* ----footer---- */
+    /* ------------------------------------------------------------------------ */
+    footer {
+        background-color: #222;
+        padding-block: 20px;
+
+        text-align: center;
+        color: #fff;
+
+        width: 100%;
+
+        display: block;
+    }
+}
