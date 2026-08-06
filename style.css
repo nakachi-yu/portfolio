@@ -41,15 +41,10 @@ main {
     /* サイズ */
     height: 100vh;
 
+    /* 余白 */
     /* ヘッダーとかぶらないようにする設定 */
     margin-left: var(--sidebar-width);
-
-    /* 余白 */
-    margin-left: var(--sidebar-width);
     padding: 60px;
-
-    /* サイズ */
-    height: 100vh;
 
     /* flex/Grid */
     display: flex;
@@ -111,8 +106,7 @@ ul {
 }
 
 /* ---------<<<白帯>>>--------- */
-.loading-title,
-.loading-sub {
+.loading-title{
     /* 配置 */
     position: relative;
 
@@ -125,6 +119,9 @@ ul {
 .loading-sub-text {
     /* 文字 */
     white-space: nowrap;
+     font-size: 32px;
+     text-align: center;
+     
 
     /* 見た目 */
     color: #fff;
@@ -135,16 +132,6 @@ ul {
     z-index: 1;
 }
 
-.loading-title-text {
-    /* 文字 */
-    font-size: 32px;
-}
-
-.loading-sub-text {
-    /* 文字 */
-    font-size: 32px;
-    text-align: center;
-}
 
 /* ---------<<<縮んだ後の白帯>>>--------- */
 .loading-title-mask,
@@ -162,6 +149,8 @@ ul {
     /* 見た目 */
     background: #fff;
 }
+
+
 
 /* ---------<<<下部の白線>>>--------- */
 .loading-title-hide {
@@ -347,6 +336,11 @@ header a.show {
 #profile {
     /* 見た目 */
     display: none;
+}
+
+/* アコーディオン */
+.acordion-content {
+    display: block;
 }
 
 /* ---------<<<ABOUTの上部>>>--------- */
@@ -692,7 +686,7 @@ header a.show {
 
     /* サイズ */
     width: 100%;
-    height: fit-content;
+    /* height: fit-content; */
 
     /* 余白 */
     margin-top: 30px;
@@ -737,6 +731,35 @@ header a.show {
     overflow-x: hidden
 }
 
+.tab-content ul .skill-list {
+    /* flex/Grid */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+
+    /* スクロールバー */
+    overflow-y: hidden;
+}
+
+/* チェックマーク */
+.tab-content ul .skill-list li {
+    position: relative;
+    padding-left: 32px;
+}
+
+
+.tab-content ul .skill-list li::after {
+    content: "✓";
+    position: absolute;
+    left: 3px;
+    top: 0;
+
+    color: #2525258f;
+    font-size: 17px;
+    font-weight: bolder;
+}
+
 .tab-content li {
     /* 文字 */
     font-weight: 500;
@@ -755,6 +778,8 @@ header a.show {
     /* 余白 */
     margin-bottom: 25px;
 }
+
+
 
 
 /* アイコン下の文字 */
@@ -922,9 +947,11 @@ header a.show {
     /* サイズ */
     width: fit-content;
 
+
     /* flex/Grid */
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 10px;
 }
 
@@ -1037,6 +1064,11 @@ header a.show {
     height: 100%;
 }
 
+/* 家事代行サービスのレスポンシブ改行 */
+.cat-br {
+    display: none;
+}
+
 /* ===========================
    コンセプト
 =========================== */
@@ -1045,7 +1077,7 @@ header a.show {
     /* flex/Grid */
     display: grid;
     grid-template-columns: 35% 65%;
-    
+
     /* 見た目 */
     background: #fff;
     border-radius: 12px;
@@ -1257,7 +1289,7 @@ header a.show {
 
 
 /* =========================
-猫専門ペットシッター（PC版、スマホ版）
+猫専門ペットシッター（PC版レイアウト、スマホ版レイアウト）
 ========================= */
 
 .work-mockup {
@@ -1266,7 +1298,7 @@ header a.show {
 }
 
 /* =========================
-PC版
+PC版レイアウト
 ========================= */
 .pc-mockup {
     /* サイズ */
@@ -1297,7 +1329,7 @@ PC版
 }
 
 /* =========================
-スマホ版
+スマホ版レイアウト
 ========================= */
 .sp-mockup {
     /* サイズ */
@@ -1497,41 +1529,9 @@ PC版
     transform: translate(0);
 }
 
-
-
-/* ==================== */
-/* スマホ */
-/* ==================== */
-
-@media screen and (max-width:767px) {
-
-    header {
-        display: none;
-    }
-
-    main {
-        margin-left: 0;
-        padding: 20px;
-    }
-
-    .about-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .profile {
-        flex-direction: column;
-    }
-
-    .profile-img {
-        width: 100%;
-    }
-
-    .profile h2 {
-        font-size: 36px;
-    }
-
-    .skill-grid {
-        grid-template-columns: 1fr;
-    }
-
+/* ------------------------------------------------------------------------ */
+/* ----footer---- */
+/* ------------------------------------------------------------------------ */
+footer {
+    display: none;
 }
