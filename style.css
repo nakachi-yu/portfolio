@@ -78,6 +78,13 @@ ul {
     --sidebar-width: 20%;
 }
 
+h2{
+    font-size: 24px;
+}
+
+p{
+    font-size: 16px;
+}
 /* ------------------------------------------------------------------------ */
 /* ----loading---- */
 /* ------------------------------------------------------------------------ */
@@ -416,6 +423,7 @@ header a.show {
 #profile-my h2 {
     /* 文字 */
     font-size: 48px;
+    white-space: nowrap;
 
     /* 余白 */
     margin-bottom: 10px;
@@ -492,11 +500,6 @@ header a.show {
 
 
 /* 経歴 */
-.timeline h3 {
-    /* 余白 */
-    margin-bottom: 30px;
-}
-
 .timeline ul {
     /* 配置 */
     position: relative;
@@ -1459,7 +1462,7 @@ PC版レイアウト
     padding: 25px;
 }
 
-.card h3 {
+.card h2 {
     margin-bottom: 30px;
 }
 
